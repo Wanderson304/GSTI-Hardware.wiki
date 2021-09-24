@@ -1,6 +1,7 @@
 **Formação**
 
 [Manutenção de NoteBook](https://www.youtube.com/watch?v=1zvoHU-oRv4&list=PLrhGs9QBzk760X-Pqys6934PFki5cLkwl) <br>
+[Academia do Hardwar](https://www.academiadohardware.com/?fbclid=IwAR3ZEx49ENLS92qCWTpbp7dix_CMoeYrG59ihV6YgHk-BdTjyaqPFy8rsrA) <br>
 
 **Outros**
 
