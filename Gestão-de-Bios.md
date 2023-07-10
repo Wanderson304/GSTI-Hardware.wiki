@@ -1,1 +1,4 @@
 **Gestão de Bios**
+
+[Curso de Bios - Básico](https://www.youtube.com/watch?v=IsKQzgb39Cw&list=PLwqrx9A7eSH1tgqk6FG92EVqhoBVY9tpd) <br>
+[Curso gravação de BIOS](https://www.youtube.com/watch?v=eop72DQ9fog&list=PLN29t0aXLwSq1rB2H23KM9vmLBv6YEdm8) <br>
