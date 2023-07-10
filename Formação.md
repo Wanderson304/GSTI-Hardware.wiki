@@ -8,3 +8,4 @@
 
 [Como Trocar a Tela de um NoteBook - Aula Professor Daniel](https://www.youtube.com/watch?v=_XJN78sujJk) <br>
 [Reparos de notebooks na bancada](https://www.youtube.com/playlist?list=PLkS_SZsUwtphPhI6qBQz8KjADlCgewUjQ) <br>
+[Consertos de Placa Mãe de Desktop](https://www.youtube.com/playlist?list=PLk4Gdjqho3oVf69ktowxDZZjqKHtVV0Wk)
