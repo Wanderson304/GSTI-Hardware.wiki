@@ -1,1 +1,4 @@
 **SSD**
+
+[SSD para HD: Como CLONAR, instalar o Windows e particionar. GUIA passo a passo e dicas](https://www.youtube.com/watch?v=aMkKle3_ijI) <br> 
+[Como Clonar um HD para um SSD (Tutorial Completo 2023)](https://www.youtube.com/watch?v=kzZ-IoThbHg) <br> 
