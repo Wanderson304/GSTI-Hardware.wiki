@@ -7,4 +7,5 @@
 [Aula 02 - Como Entender o Funcionamento das Placas?](https://www.youtube.com/watch?v=WzvJtpXU0ak) <br>
 [Aula 03 - Identificando Defeitos na Prática](https://www.youtube.com/watch?v=_2A5zGgVegQ) <br>
 [Conserto de PLaca Mãe](https://www.youtube.com/watch?v=HIqwLqE3Vlo&list=PLYHpoCVyRl13jvF2aLWf9LSZgawpHHAct) <br>
+[Curso esquemas eletricos rec placas intermediario](https://academiadohardware.com/esquemas_eletricos_rec_placas_intermediario/) <br>
 
