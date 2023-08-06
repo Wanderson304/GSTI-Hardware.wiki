@@ -9,3 +9,5 @@
 [Conserto de PLaca Mãe](https://www.youtube.com/watch?v=HIqwLqE3Vlo&list=PLYHpoCVyRl13jvF2aLWf9LSZgawpHHAct) <br>
 [Curso esquemas eletricos rec placas intermediario](https://academiadohardware.com/esquemas_eletricos_rec_placas_intermediario/) <br>
 
+[Notebook HP G42-220BR não liga? A Kingtech resolve](https://www.youtube.com/watch?v=0siQcPFR280) <br>
+
