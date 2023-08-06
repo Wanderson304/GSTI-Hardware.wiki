@@ -13,4 +13,5 @@
 
 [Notebook HP G42-220BR não liga? A Kingtech resolve](https://www.youtube.com/watch?v=0siQcPFR280) <br>
 [Análise e reparo de placa do HP g42-defeito no diodo PD1](https://www.youtube.com/watch?v=q5QskQ6jbt4) <br>
+[Notebook HP G42 Não Liga (RESOLVIDO)!](https://www.youtube.com/watch?v=IlRWY6mNXmI) <br>
 
