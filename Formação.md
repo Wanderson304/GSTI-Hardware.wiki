@@ -15,4 +15,5 @@
 
 **Dicas rápidas**
 
-[DICAS RÁPIDAS](https://www.youtube.com/playlist?list=PLN29t0aXLwSrHdlu-XFbwwRuXcI8lY_Gn) - [[Várias dicas** <br>
+[DICAS RÁPIDAS](https://www.youtube.com/playlist?list=PLN29t0aXLwSrHdlu-XFbwwRuXcI8lY_Gn) - [[Várias dicas]] <br>
+[Casos Resolvidos](https://www.youtube.com/playlist?list=PLN29t0aXLwSqcaTjj0tdqQvGrN2Zg_1Lw) <br>
