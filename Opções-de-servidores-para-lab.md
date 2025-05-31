@@ -6,8 +6,8 @@ Associado a [VxRail](https://github.com/Wanderson304/GSTI-Virtualizacao-VMware/w
 [Como configurar iDRAC](https://www.dell.com/support/kbdoc/pt-br/000179517/poweredge-como-configurar-o-idrac-e-as-op%C3%A7%C3%B5es-de-gerenciamento-de-sistema-em-servidores) <br>
 [PowerEdge: Guia de inicialização inicial do servidor](https://www.dell.com/support/kbdoc/pt-br/000123958/poweredge-guia-de-inicializa%C3%A7%C3%A3o-inicial-do-servidor) <br>
 
-[Servidor Dell PowerEdge R710](https://www.levelmicro.com.br/produtos/servidor-dell-poweredge-r710-intel-xeon-x5660-32-gb-sem-hdd-usado/?utm_source=Facebook_ads&utm_medium=23851290896490040&utm_campaign=27%2F08++-+CONVERS%C3%83O+-+VIEW+PRODUTO+SERVIDORES+-+R710&utm_content=Facebook_Desktop_Feed&fbclid=IwAR3hDY9xuSV3hbRE1sH5G-ma1OTFS-c0LVuXr5QXgc0DGVWvruOGAEKfWQQ) <br>
-[Servidor Dell PowerEdge R610](https://www.levelmicro.com.br/produtos/servidor-dell-poweredge-r610-intel-xeon-e5504-32gb-sem-hdd-usado/) <br>
+[Servidor Dell PowerEdge R710](https://www.levelmicro.com.br/produtos/servidor-dell-poweredge-r710-intel-xeon-x5660-32-gb-sem-hdd-usado/?utm_source=Facebook_ads&utm_medium=23851290896490040&utm_campaign=27%2F08++-+CONVERS%C3%83O+-+VIEW+PRODUTO+SERVIDORES+-+R710&utm_content=Facebook_Desktop_Feed&fbclid=IwAR3hDY9xuSV3hbRE1sH5G-ma1OTFS-c0LVuXr5QXgc0DGVWvruOGAEKfWQQ) - >> [Manual](https://www.dell.com/support/product-details/pt-br/product/poweredge-r710/docs)<br>
+[Servidor Dell PowerEdge R610](https://www.levelmicro.com.br/produtos/servidor-dell-poweredge-r610-intel-xeon-e5504-32gb-sem-hdd-usado/) - >> [manual](https://www.dell.com/support/product-details/pt-br/product/poweredge-r610/docs) <br>
 
 _Locais de compra_
 
