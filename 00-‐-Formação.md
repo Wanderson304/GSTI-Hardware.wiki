@@ -17,3 +17,7 @@
 
 [DICAS RÁPIDAS](https://www.youtube.com/playlist?list=PLN29t0aXLwSrHdlu-XFbwwRuXcI8lY_Gn) - [[Várias dicas]] <br>
 [Casos Resolvidos](https://www.youtube.com/playlist?list=PLN29t0aXLwSqcaTjj0tdqQvGrN2Zg_1Lw) <br>
+
+**Séries**
+
+[Reparo e Manutenção de Notebook](https://www.youtube.com/watch?v=2VOWa0rS8FI&list=PLN29t0aXLwSpCZ_jdyp4Vu0wq8GoojBzL) - [[BASE]] <br>
