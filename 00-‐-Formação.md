@@ -1,6 +1,6 @@
 **Formação**
 
-[Manutenção de NoteBook](https://www.youtube.com/watch?v=1zvoHU-oRv4&list=PLrhGs9QBzk760X-Pqys6934PFki5cLkwl) <br>
+[Manutenção de NoteBook](https://www.youtube.com/watch?v=1zvoHU-oRv4&list=PLrhGs9QBzk760X-Pqys6934PFki5cLkwl) - Aula 03 - ... <br>
 [Consertos de Placa Mãe de Desktop](https://www.youtube.com/playlist?list=PLk4Gdjqho3oVf69ktowxDZZjqKHtVV0Wk) <br>
 [Manutenção de NoteBook II](https://www.youtube.com/watch?v=2VOWa0rS8FI&list=PLN29t0aXLwSpCZ_jdyp4Vu0wq8GoojBzL&index=1) <br>
 [Academia do Hardwar](https://www.academiadohardware.com/?fbclid=IwAR3ZEx49ENLS92qCWTpbp7dix_CMoeYrG59ihV6YgHk-BdTjyaqPFy8rsrA) <br>
