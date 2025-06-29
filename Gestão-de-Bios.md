@@ -3,6 +3,7 @@
 [Curso de Bios - Básico](https://www.youtube.com/watch?v=IsKQzgb39Cw&list=PLwqrx9A7eSH1tgqk6FG92EVqhoBVY9tpd) <br>
 [Configuração do Bios](https://www.youtube.com/watch?v=RaFlaWFrur0) <br>
 [Curso gravação de BIOS](https://www.youtube.com/watch?v=eop72DQ9fog&list=PLN29t0aXLwSq1rB2H23KM9vmLBv6YEdm8) <br>
+[Curso Completo de Gravação de Bios de Desktop e NoteBook](https://www.youtube.com/watch?v=05U9x_7geNg&list=PLrhGs9QBzk760X-Pqys6934PFki5cLkwl&index=2) <br>
 
 **Outros**
 
