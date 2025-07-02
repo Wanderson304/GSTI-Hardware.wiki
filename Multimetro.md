@@ -5,3 +5,4 @@
 [Uso do multímetro para medições em uma placa-mãe - 1](https://www.youtube.com/watch?v=AWuTepR4l08) <br/>
 [Uso Básico do Multímetro para Técnico em Informática ](https://www.youtube.com/watch?v=8Q9kFVrWCkE) <br>
 [CURSO GRÁTIS DE MULTÍMETRO DIGITAL VÍDEO COMPLETO](https://www.youtube.com/watch?v=03AGQ_9vKVQ) <br>
+[Dominando o Multimetro](https://hotmart.com/pt-br/club/domine-o-multimetro/products/4470954?itm_medium=internal&itm_source=thankyoupage&itm_campaign=traffic_first-access_button_&access_source=thank_you_page) - [[Já está pago]] <br>
