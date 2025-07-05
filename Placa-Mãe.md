@@ -6,7 +6,8 @@
 [Aula 01 - Aprenda a Consertar Qualquer Placa Eletrônica](https://www.youtube.com/watch?v=2OECF0dX5ig) <br>
 [Aula 02 - Como Entender o Funcionamento das Placas?](https://www.youtube.com/watch?v=WzvJtpXU0ak) <br>
 [Aula 03 - Identificando Defeitos na Prática](https://www.youtube.com/watch?v=_2A5zGgVegQ) <br>
-[Curso esquemas eletricos rec placas intermediario](https://academiadohardware.com/esquemas_eletricos_rec_placas_intermediario/) <br>
+[REPAROS E CONSERTO DE PLACA MÃE](https://www.youtube.com/watch?v=THD-wMeNlYc&list=PLk4Gdjqho3oUgSyS_M6QfpOj86q1SPc2x) <br>
+[Curso esquemas elétricos rec placas intermediario](https://academiadohardware.com/esquemas_eletricos_rec_placas_intermediario/) <br>
 [Comprar o Curso de Pacote de videos de reparo de placa Mãe](https://www.instagram.com/icinf0/?hl=pt-br) <br>
 
 **Outros**
