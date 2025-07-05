@@ -10,6 +10,7 @@
 [CONSERTO NOTEBOOK PLACA MAE DE NOTEBOOK](https://www.youtube.com/watch?v=IO3ZxSHgYUM&list=PLk4Gdjqho3oVf69ktowxDZZjqKHtVV0Wk) <br>
 [Curso esquemas elétricos rec placas intermediario](https://academiadohardware.com/esquemas_eletricos_rec_placas_intermediario/) <br>
 [Comprar o Curso de Pacote de videos de reparo de placa Mãe](https://www.instagram.com/icinf0/?hl=pt-br) <br>
+[Comprar o Curso de Esquemas e Eletrônica e reparo de Placa mãe de Notebook](https://www.youtube.com/watch?v=4OTydvG0BVo&list=PLk4Gdjqho3oWHpb2nie1ig6QDnO54QJo-) <br>
 
 **Outros**
 
