@@ -1,3 +1,3 @@
 **Impressoras**
 
-[Impressora Multifuncional HP Laser PRO 4103fdw Mono](https://www.kabum.com.br/produto/357662/impressora-multifuncional-hp-laser-pro-4103fdw-mono-wifi-wireless-ethernet-usb-duplex-110v-branco-2z629a_696?utm_id=22430587414&gad_source=1&gad_campaignid=22430587414&gbraid=0AAAAADx-HyFuCphVNaPm-JbGFP48PIDYf&gclid=Cj0KCQjwkILEBhDeARIsAL--pjwHbMFMGsqOdkGa9Nn67ZhDQo5TmHUC7lYBf1QBw9909zlVVr-UO4caAorPEALw_wcB) <br>
+[Impressora Multifuncional HP Laser PRO 4103fdw Mono](https://www.mercadolivre.com.br/impressora-multifuncional-hp-4103-fdw-laserjet-pro-monocromatico-wi-fi-usb/p/MLB19697390#polycard_client=search-nordic&searchVariation=MLB19697390&wid=MLB5271848470&position=5&search_layout=grid&type=product&tracking_id=cfd955a9-b966-4334-be56-f1f99d1a898b&sid=search) <br>
