@@ -8,3 +8,7 @@
 
 [Impressora Multifuncional Hp Laserjet Pro M127fn 110v](https://produto.mercadolivre.com.br/MLB-3586377719-impressora-multifuncional-hp-laserjet-pro-m127fn-110v-_JM#polycard_client=recommendations_vip-v2p&reco_backend=ranker_retrieval_system_vpp_v2p_sea_boosting_full&reco_model=ranker_entity_v2_retrieval_system_vpp_v2p&reco_client=vip-v2p&reco_item_pos=0&reco_backend_type=low_level&reco_id=3b885f33-1c09-45bb-bf6f-d4440251d954) <br>
 [Como fazer a instalação da impressora HP LASERJET PRO M127FN na rede e testes](https://www.youtube.com/watch?v=4ypsNO6F8F4) <br>
+
+**Impressora multifuncional cor Epson EcoTank L3250**
+
+[Impressora multifuncional cor Epson EcoTank L3250](https://www.mercadolivre.com.br/impressora-multifuncional-cor-epson-ecotank-l3250/p/MLB34229008#polycard_client=recommendations_home_pom-promotions&reco_backend=first_search_promotions_or_top_sales&reco_model=best-seller-sorted-by-score&reco_client=home_pom-promotions&reco_item_pos=0&reco_backend_type=function&reco_id=68507418-fb2a-46d0-8679-a1837c80e93e&wid=MLB4133701599&sid=recos) <br>
