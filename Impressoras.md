@@ -12,3 +12,8 @@
 **Impressora multifuncional cor Epson EcoTank L3250**
 
 [Impressora multifuncional cor Epson EcoTank L3250](https://www.mercadolivre.com.br/impressora-multifuncional-cor-epson-ecotank-l3250/p/MLB34229008#polycard_client=recommendations_home_pom-promotions&reco_backend=first_search_promotions_or_top_sales&reco_model=best-seller-sorted-by-score&reco_client=home_pom-promotions&reco_item_pos=0&reco_backend_type=function&reco_id=68507418-fb2a-46d0-8679-a1837c80e93e&wid=MLB4133701599&sid=recos) <br>
+
+**Impressora CANON G3110**
+
+[Impressora CANON G3110](https://produto.mercadolivre.com.br/MLB-5216210666-impressora-multifuncional-colorida-canon-pixmag3110-127220v-_JM?variation=182498039392#source=shopping_cart) <br>
+[Configurando impressora Série G3010 / G3110 / G3111 - Windows](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://gazin-marketplace.s3.amazonaws.com/midias/manuais/impressora-multifuncional-tanque-de-tinta-canon-g3111-colorido-wifi-102107531940.pdf) <br>
