@@ -16,4 +16,4 @@
 **Impressora CANON G3110**
 
 [Impressora CANON G3110](https://produto.mercadolivre.com.br/MLB-5216210666-impressora-multifuncional-colorida-canon-pixmag3110-127220v-_JM?variation=182498039392#source=shopping_cart) <br>
-[Configurando impressora Série G3010 / G3110 / G3111 - Windows](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://gazin-marketplace.s3.amazonaws.com/midias/manuais/impressora-multifuncional-tanque-de-tinta-canon-g3111-colorido-wifi-102107531940.pdf) <br>
+[Configurando impressora Série G3010 / G3110 / G3111 - Windows](https://www.youtube.com/watch?v=s3dxGU2JgBE) <br>
