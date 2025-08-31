@@ -12,6 +12,7 @@
 **Impressora multifuncional cor Epson EcoTank L3250**
 
 [Impressora multifuncional cor Epson EcoTank L3250](https://www.mercadolivre.com.br/impressora-multifuncional-cor-epson-ecotank-l3250/p/MLB34229008#polycard_client=recommendations_home_pom-promotions&reco_backend=first_search_promotions_or_top_sales&reco_model=best-seller-sorted-by-score&reco_client=home_pom-promotions&reco_item_pos=0&reco_backend_type=function&reco_id=68507418-fb2a-46d0-8679-a1837c80e93e&wid=MLB4133701599&sid=recos) <br>
+[Como IMPRIMIR no PAPEL FOTOGRÁFICO na impressora Epson L3250 L4260 e similares](https://www.youtube.com/watch?v=Bx-NEU5PZJ4) <br>
 
 **Impressora CANON G3110**
 
