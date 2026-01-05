@@ -1,3 +1,3 @@
 **Carcaça**
 
-[Reparo de Carcaça Profissional](https://hotmart.com/pt-br/marketplace/produtos/curso-reparo-de-carcaca-profissional/X59286282T) <br>
+[Reparo de Carcaça Profissional](https://metodomateq.com.br/reparo-de-carcaca/) <br>
