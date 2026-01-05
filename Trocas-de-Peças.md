@@ -4,7 +4,7 @@
 _**Telas**_
 
 [COMO TROCAR TELA NOTEBOOK POSITIVO](https://www.youtube.com/watch?v=GkZGpxaZ7RQ&list=PLrhGs9QBzk760X-Pqys6934PFki5cLkwl&index=5) <br>
-[????]() <br>
+[COMO TROCAR TELA NOTEBOOK ASUS](https://www.youtube.com/watch?v=rxNBQtkHqM8&list=PLrhGs9QBzk760X-Pqys6934PFki5cLkwl&index=6) <br>
 
 _**Carcaça**_
 
