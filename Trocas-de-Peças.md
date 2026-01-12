@@ -5,6 +5,7 @@ _**Telas**_
 
 [COMO TROCAR TELA NOTEBOOK POSITIVO](https://www.youtube.com/watch?v=GkZGpxaZ7RQ&list=PLrhGs9QBzk760X-Pqys6934PFki5cLkwl&index=5) <br>
 [COMO TROCAR TELA NOTEBOOK ASUS](https://www.youtube.com/watch?v=rxNBQtkHqM8&list=PLrhGs9QBzk760X-Pqys6934PFki5cLkwl&index=6) <br>
+[CURSO GRÁTIS MANUTENÇÃO EM NOTEBOOK - AULA 7 COMO TROCAR A TELA DO NOTEBOOK SAMSUNG](https://www.youtube.com/watch?v=YghonSq-sRE&list=PLrhGs9QBzk760X-Pqys6934PFki5cLkwl&index=7) <br>
 
 _**Carcaça**_
 
