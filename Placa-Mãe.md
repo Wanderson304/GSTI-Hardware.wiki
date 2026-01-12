@@ -1,7 +1,9 @@
 **Placa Mãe**
 
 [Curso Eletrônica Básica](https://www.youtube.com/playlist?list=PLUnZzYsKdghvoZ8mYE9ejhtTQ3BjaxJme) <br> 
+[Curso esquema elétrico](https://www.youtube.com/watch?v=hFi6Y9ecvZ8&list=PLN29t0aXLwSqO3n_RuuneiAjFOGvlHiFD) <br>
 [NÃO Consegue Entender o Funcionamento de PLACAS ELETRÔNICAS? Comece Agora - Eletronica Facil](https://www.youtube.com/watch?v=T3t95Odu10Q) <br> 
+
 [Aprenda Como Reparar Uma Placa Mãe de Computador Passo a Passo](https://www.youtube.com/watch?v=2kwYFrj6Hpg) <br>
 [Reparo De Placa Mãe Agora?](https://www.youtube.com/watch?v=rAumlMtkBqA) <br>
 [Aula 01 - Aprenda a Consertar Qualquer Placa Eletrônica](https://www.youtube.com/watch?v=2OECF0dX5ig) <br>
