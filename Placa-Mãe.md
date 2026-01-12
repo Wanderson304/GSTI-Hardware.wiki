@@ -9,6 +9,7 @@
 [Aula 03 - Identificando Defeitos na Prática](https://www.youtube.com/watch?v=_2A5zGgVegQ) <br>
 [REPAROS E CONSERTO DE PLACA MÃE](https://www.youtube.com/watch?v=THD-wMeNlYc&list=PLk4Gdjqho3oUgSyS_M6QfpOj86q1SPc2x) <br>
 [CONSERTO NOTEBOOK PLACA MAE DE NOTEBOOK](https://www.youtube.com/watch?v=IO3ZxSHgYUM&list=PLk4Gdjqho3oVf69ktowxDZZjqKHtVV0Wk) <br>
+[Curso de Reparo de Placas Mãe de Desktops](https://joselitosf.kpages.online/nova-pagina-539feb15-3a3c-409b-9df5-396e19ff40d3) <br>
 [Curso esquemas elétricos rec placas intermediario](https://academiadohardware.com/esquemas_eletricos_rec_placas_intermediario/) <br>
 [Comprar o Curso de Pacote de videos de reparo de placa Mãe](https://www.instagram.com/icinf0/?hl=pt-br) <br>
 [Comprar o Curso de Esquemas e Eletrônica e reparo de Placa mãe de Notebook](https://www.youtube.com/watch?v=4OTydvG0BVo&list=PLk4Gdjqho3oWHpb2nie1ig6QDnO54QJo-) <br>
