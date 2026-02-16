@@ -1,3 +1,7 @@
 **Fonte de Bancada**
 
 [Curso Fonte de bancada](https://www.youtube.com/watch?v=6E468E-hZt8&list=PLN29t0aXLwSpBQPvqkfsma9MJa-nhDa9G) <br>
+[Como utilizar a FONTE DE BANCADA do JEITO CERTO?](https://www.youtube.com/watch?v=7PMRHtS1y-8) <br>
+[COMO USAR A FONTE DE BANCADA CORRETAMENTE](https://www.youtube.com/watch?v=4v23eXVwsB0) <br>
+[Aprenda a encontrar na prática curto na placa mãe usando apenas a fonte de bancada.](https://www.youtube.com/watch?v=Dxo-DnbKwT4) <br>
+[Livros Bancada, Multimetros e Capacimetros](https://hotmart.com/pt-br/marketplace/produtos/fontes-de-bancada-multimetros-e-capacimetros/A86801132K) <br>
