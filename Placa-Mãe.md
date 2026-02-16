@@ -15,6 +15,8 @@
 [Curso esquemas elétricos rec placas intermediario](https://academiadohardware.com/esquemas_eletricos_rec_placas_intermediario/) <br>
 [Comprar o Curso de Pacote de videos de reparo de placa Mãe](https://www.instagram.com/icinf0/?hl=pt-br) <br>
 [Comprar o Curso de Esquemas e Eletrônica e reparo de Placa mãe de Notebook](https://www.youtube.com/watch?v=4OTydvG0BVo&list=PLk4Gdjqho3oWHpb2nie1ig6QDnO54QJo-) <br>
+
+[Técnica de análise placa mãe de notebook (Circuito de entrada)!](https://www.youtube.com/watch?v=zugJh3fplRY) <br>
 [O que analisar em uma placa mãe de notebook que liga sem imagem. (Sem esquema elétrico)](https://www.youtube.com/watch?v=3nqDn--_hvg) <br>
 [Sem esquemas! Os pontos cruciais para analisar uma placa mãe de notebook que não liga. (Placa morta)](https://www.youtube.com/watch?v=_84kNo8HV7Y) <br>
 
@@ -23,10 +25,6 @@
 [Baixar ESquemas de placa mãe](https://diskrekuperar.com.br/pages/downloads-gratis-secao-esquemas-eletricos?srsltid=AfmBOorGC2d-MHS_t_myL23pPCRWtyKtjuZzwxzJ_ceOj3_ypi-E5672) - [[TOP]] <br>
 [Baixar ESQUEMA DE PLACA Na Internet - SIGA ESTE PASSO a PASSO no Site ELEKTROTANYA! Eletronica Facil](https://www.youtube.com/watch?v=FD2Euxk7GV4) <br>
 [Esquema de Placa Eletronica - Como Baixar em 4 PASSOS? Eletronica Facil](https://www.youtube.com/watch?v=E-9trg92q2k) <br>
-
-
-
-
 
 **Outros**
 
