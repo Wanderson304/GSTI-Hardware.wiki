@@ -10,3 +10,7 @@
 [COMO ENCONTRAR O DEFEITO NA PLACA Usando Fonte de Bancada Passo a Passo? Eletronica Facil](https://www.youtube.com/watch?v=wh9F55TFOeQ) - [[BASE]] <br> 
 
 Siga para [Formação](https://github.com/Wanderson304/GSTI-Hardware/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
+
+**Outros**
+
+[Técnica Raiz 03 - Achando peças em curto usando a fonte de bancada!!!](https://www.youtube.com/watch?v=NxN4CojZP6Y) <br>
