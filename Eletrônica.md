@@ -6,3 +6,7 @@
 [Curso de eletrônica - Básico](https://www.estudandoeletronica.com.br/) <br>
 
 Siga para [Formação Placa Mãe](https://github.com/Wanderson304/GSTI-Hardware/wiki/Placa-M%C3%A3e) <br>
+
+**Outros**
+
+????
