@@ -5,7 +5,8 @@
 [Como utilizar a FONTE DE BANCADA do JEITO CERTO?](https://www.youtube.com/watch?v=7PMRHtS1y-8) <br>
 [COMO USAR A FONTE DE BANCADA CORRETAMENTE](https://www.youtube.com/watch?v=4v23eXVwsB0) <br>
 [Aprenda a encontrar na prática curto na placa mãe usando apenas a fonte de bancada.](https://www.youtube.com/watch?v=Dxo-DnbKwT4) <br>
-[Livros Bancada, Multimetros e Capacimetros](https://hotmart.com/pt-br/marketplace/produtos/fontes-de-bancada-multimetros-e-capacimetros/A86801132K) <br>
+[Curso Rápido de Fonte de Bancada da Disk Rekuperar](https://diskrekuperar.com.br/products/curso-de-fonte-assimetrica-da-disk-rekuperar) <br>
+
 [Como utilizar um fonte de bancada de eletrônica! Fonte AFR FA3005P](https://www.youtube.com/watch?v=SEzzl4BxsL0) <br>
 [COMO ENCONTRAR O DEFEITO NA PLACA Usando Fonte de Bancada Passo a Passo? Eletronica Facil](https://www.youtube.com/watch?v=wh9F55TFOeQ) - [[BASE]] <br> 
 
@@ -14,3 +15,4 @@ Siga para [Formação](https://github.com/Wanderson304/GSTI-Hardware/wiki/00-%E2
 **Outros**
 
 [Técnica Raiz 03 - Achando peças em curto usando a fonte de bancada!!!](https://www.youtube.com/watch?v=NxN4CojZP6Y) <br>
+[Livros Bancada, Multimetros e Capacimetros](https://hotmart.com/pt-br/marketplace/produtos/fontes-de-bancada-multimetros-e-capacimetros/A86801132K) <br>
