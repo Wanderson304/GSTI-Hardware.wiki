@@ -17,6 +17,7 @@
 [Técnica de análise placa mãe de notebook (Circuito de entrada)!](https://www.youtube.com/watch?v=zugJh3fplRY) - [[BASE]] <br>
 [O que analisar em uma placa mãe de notebook que liga sem imagem. (Sem esquema elétrico)](https://www.youtube.com/watch?v=3nqDn--_hvg) <br>
 [Sem esquemas! Os pontos cruciais para analisar uma placa mãe de notebook que não liga. (Placa morta)](https://www.youtube.com/watch?v=_84kNo8HV7Y) <br>
+[Como encontrar curto na Placa Mãe](https://www.youtube.com/watch?v=HtFa5gYXYZU) <br>
 
 **Esquemas de Placa Mãe**
 
