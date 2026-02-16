@@ -20,11 +20,7 @@
 [COMO ENCONTRAR CURTO EM QUALQUE PLACA MÃE DE FORMA SIMPLES [ PASSO À PASSO ]](https://www.youtube.com/watch?v=d8ua1c9J2Lo) <br>
 [Aprenda a analisar uma placa mãe de notebook que não liga! Passo a passo até descobrir o defeito](https://www.youtube.com/watch?v=WfmSv3mVwPc) <br>
 [Curso de Especialização em Reparo de Placas-Mãe de Notebooks](https://diskrekuperar.com.br/products/curso-de-especializacao-em-reparo-de-placas-mae-de-notebooks) <br>
-[]() <br>
-[]() <br>
-[]() <br>
-
-
+[Curso Rápido de Boardview da Disk Rekuperar](https://diskrekuperar.com.br/products/download-do-curso-de-boardview-da-disk-rekuperar) - [[BASE]] <br>
 
 **Esquemas de Placa Mãe**
 
