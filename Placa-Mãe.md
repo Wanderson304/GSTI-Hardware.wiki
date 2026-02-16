@@ -19,12 +19,19 @@
 [Como encontrar curto na Placa Mãe](https://www.youtube.com/watch?v=HtFa5gYXYZU) <br>
 [COMO ENCONTRAR CURTO EM QUALQUE PLACA MÃE DE FORMA SIMPLES [ PASSO À PASSO ]](https://www.youtube.com/watch?v=d8ua1c9J2Lo) <br>
 [Aprenda a analisar uma placa mãe de notebook que não liga! Passo a passo até descobrir o defeito](https://www.youtube.com/watch?v=WfmSv3mVwPc) <br>
+[Curso de Especialização em Reparo de Placas-Mãe de Notebooks](https://diskrekuperar.com.br/products/curso-de-especializacao-em-reparo-de-placas-mae-de-notebooks) <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
+
 
 **Esquemas de Placa Mãe**
 
 [Baixar ESquemas de placa mãe](https://diskrekuperar.com.br/pages/downloads-gratis-secao-esquemas-eletricos?srsltid=AfmBOorGC2d-MHS_t_myL23pPCRWtyKtjuZzwxzJ_ceOj3_ypi-E5672) - [[TOP]] <br>
 [Baixar ESQUEMA DE PLACA Na Internet - SIGA ESTE PASSO a PASSO no Site ELEKTROTANYA! Eletronica Facil](https://www.youtube.com/watch?v=FD2Euxk7GV4) <br>
 [Esquema de Placa Eletronica - Como Baixar em 4 PASSOS? Eletronica Facil](https://www.youtube.com/watch?v=E-9trg92q2k) <br>
+[CHE QUALQUER ESQUEMA DE PLACA em 1 Minuto (com ChatGPT) - Eletronica Facil](https://www.youtube.com/watch?v=N8KgT_8qVDo) - [[BASE]] <br>
 
 Siga para [Formação](https://github.com/Wanderson304/GSTI-Hardware/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 
