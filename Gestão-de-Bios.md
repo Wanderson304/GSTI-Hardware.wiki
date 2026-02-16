@@ -7,6 +7,8 @@
 [Curso Completo de Gravação de Bios de Desktop e NoteBook](https://www.youtube.com/watch?v=05U9x_7geNg&list=PLrhGs9QBzk760X-Pqys6934PFki5cLkwl&index=2) <br>
 [Curso de Regravação de Bios da Disk Rekuperar](https://diskrekuperar.com.br/products/curso-de-regravacao-de-bios-da-disk-rekuperar) <br>
 
+Siga para [Formação](https://github.com/Wanderson304/GSTI-Hardware/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
+
 **Outros**
 
 [Notebook HP G42-220BR não liga? A Kingtech resolve](https://www.youtube.com/watch?v=0siQcPFR280) <br>
