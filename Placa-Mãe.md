@@ -17,9 +17,18 @@
 [Comprar o Curso de Esquemas e Eletrônica e reparo de Placa mãe de Notebook](https://www.youtube.com/watch?v=4OTydvG0BVo&list=PLk4Gdjqho3oWHpb2nie1ig6QDnO54QJo-) <br>
 [O que analisar em uma placa mãe de notebook que liga sem imagem. (Sem esquema elétrico)](https://www.youtube.com/watch?v=3nqDn--_hvg) <br>
 
-**Outros**
+**Esquemas de Placa Mãe**
 
 [Baixar ESquemas de placa mãe](https://diskrekuperar.com.br/pages/downloads-gratis-secao-esquemas-eletricos?srsltid=AfmBOorGC2d-MHS_t_myL23pPCRWtyKtjuZzwxzJ_ceOj3_ypi-E5672) - [[TOP]] <br>
+[Baixar ESQUEMA DE PLACA Na Internet - SIGA ESTE PASSO a PASSO no Site ELEKTROTANYA! Eletronica Facil](https://www.youtube.com/watch?v=FD2Euxk7GV4) <br>
+
+
+
+
+
+
+**Outros**
+
 [Notebook HP G42-220BR não liga? A Kingtech resolve](https://www.youtube.com/watch?v=0siQcPFR280) <br>
 [Análise e reparo de placa do HP g42-defeito no diodo PD1](https://www.youtube.com/watch?v=q5QskQ6jbt4) <br>
 [Notebook HP G42 Não Liga (RESOLVIDO)!](https://www.youtube.com/watch?v=IlRWY6mNXmI) <br>
