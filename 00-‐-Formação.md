@@ -4,7 +4,7 @@
 [Manutenção de NoteBook II](https://cursonotebook.com.br/) <br>
 [Formação Multimetro](https://github.com/Wanderson304/GSTI-Hardware/wiki/Multimetro) <br>
 
-[Formação Eletronica]() <br>
+[Formação Eletronica](https://github.com/Wanderson304/GSTI-Hardware/wiki/Eletr%C3%B4nica) <br>
 
 [Consertos de Placa Mãe de Desktop](https://www.youtube.com/playlist?list=PLk4Gdjqho3oVf69ktowxDZZjqKHtVV0Wk) <br>
 [Manutenção de NoteBook I](https://www.youtube.com/watch?v=2VOWa0rS8FI&list=PLN29t0aXLwSpCZ_jdyp4Vu0wq8GoojBzL&index=1) <br>
