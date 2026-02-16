@@ -2,6 +2,7 @@
 
 [Manutenção de NoteBook](https://www.youtube.com/watch?v=1zvoHU-oRv4&list=PLrhGs9QBzk760X-Pqys6934PFki5cLkwl) - Aula 11 - ... <br>
 [Manutenção de NoteBook II](https://cursonotebook.com.br/) <br>
+[Curso Multimetro](https://github.com/Wanderson304/GSTI-Hardware/wiki/Multimetro) <br>
 
 [Curso eletrônica básica](https://www.youtube.com/playlist?list=PLUnZzYsKdghvoZ8mYE9ejhtTQ3BjaxJme) <br> 
 [Curso esquema elétrico](https://www.youtube.com/watch?v=hFi6Y9ecvZ8&list=PLN29t0aXLwSqO3n_RuuneiAjFOGvlHiFD) <br>
