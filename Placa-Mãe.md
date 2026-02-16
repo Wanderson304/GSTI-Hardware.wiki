@@ -16,6 +16,7 @@
 [Comprar o Curso de Pacote de videos de reparo de placa Mãe](https://www.instagram.com/icinf0/?hl=pt-br) <br>
 [Comprar o Curso de Esquemas e Eletrônica e reparo de Placa mãe de Notebook](https://www.youtube.com/watch?v=4OTydvG0BVo&list=PLk4Gdjqho3oWHpb2nie1ig6QDnO54QJo-) <br>
 [O que analisar em uma placa mãe de notebook que liga sem imagem. (Sem esquema elétrico)](https://www.youtube.com/watch?v=3nqDn--_hvg) <br>
+[Sem esquemas! Os pontos cruciais para analisar uma placa mãe de notebook que não liga. (Placa morta)](https://www.youtube.com/watch?v=_84kNo8HV7Y) <br>
 
 **Esquemas de Placa Mãe**
 
