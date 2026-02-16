@@ -7,4 +7,4 @@
 [CURSO GRÁTIS DE MULTÍMETRO DIGITAL VÍDEO COMPLETO](https://www.youtube.com/watch?v=03AGQ_9vKVQ) <br>
 [Dominando o Multimetro](https://hotmart.com/pt-br/club/domine-o-multimetro/products/4470954?itm_medium=internal&itm_source=thankyoupage&itm_campaign=traffic_first-access_button_&access_source=thank_you_page) - [[Já está pago]] <br>
 
-Siga para [Formação Eletrônica](https://github.com/Wanderson304/GSTI-Hardware/wiki/Eletr%C3%B4nica
+Siga para [Formação Eletrônica](https://github.com/Wanderson304/GSTI-Hardware/wiki/Eletr%C3%B4nica) 
