@@ -24,6 +24,8 @@
 [Baixar ESQUEMA DE PLACA Na Internet - SIGA ESTE PASSO a PASSO no Site ELEKTROTANYA! Eletronica Facil](https://www.youtube.com/watch?v=FD2Euxk7GV4) <br>
 [Esquema de Placa Eletronica - Como Baixar em 4 PASSOS? Eletronica Facil](https://www.youtube.com/watch?v=E-9trg92q2k) <br>
 
+Siga para [Formação](https://github.com/Wanderson304/GSTI-Hardware/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
+
 **Outros**
 
 [Notebook HP G42-220BR não liga? A Kingtech resolve](https://www.youtube.com/watch?v=0siQcPFR280) <br>
