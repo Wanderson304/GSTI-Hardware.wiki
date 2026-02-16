@@ -1,6 +1,6 @@
 **Formação**
 
-[Manutenção de NoteBook](https://www.youtube.com/watch?v=1zvoHU-oRv4&list=PLrhGs9QBzk760X-Pqys6934PFki5cLkwl) - Aula 11 - ... <br>
+[Manutenção de NoteBook](https://www.youtube.com/watch?v=1zvoHU-oRv4&list=PLrhGs9QBzk760X-Pqys6934PFki5cLkwl) - Aula 12 - ... <br>
 [Manutenção de NoteBook II](https://cursonotebook.com.br/) <br>
 [Formação Multimetro](https://github.com/Wanderson304/GSTI-Hardware/wiki/Multimetro) <br>
 
