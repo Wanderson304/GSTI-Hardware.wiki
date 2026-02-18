@@ -5,6 +5,11 @@
 [Curso esquema elétrico](https://www.youtube.com/watch?v=hFi6Y9ecvZ8&list=PLN29t0aXLwSqO3n_RuuneiAjFOGvlHiFD) <br>
 [Curso de eletrônica - Básico](https://www.estudandoeletronica.com.br/) <br>
 
+[AULA 1 - ELETRÔNICA 4X: POR ONDE COMEÇAR QUALQUER REPARO](https://www.youtube.com/watch?v=WpoqhxbFacE) <br>
+[AULA 2 - ELETRÔNICA 4X: ESQUEMAS ELÉTRICOS - COMO CONSERGUIR LER E INTERPRETAR](https://www.youtube.com/watch?v=OgTQ7ooaKv4) <br>
+[AULA 3 - ELETRÔNICA 4X: ANÁLISE AVANÇADA DE CIRCUITOS E COMPONENTES](https://www.youtube.com/watch?v=q_NS2BrbrXw) <br>
+[AULA 4 - ELETRÔNICA 4X: COMO FAZER REPAROS SEM ESQUEMA ELÉTRICO?](https://www.youtube.com/watch?v=dIuQqWOzZew) <br>
+
 Siga para [Formação Fonte de Bancada](https://github.com/Wanderson304/GSTI-Hardware/wiki/Fonte-de-Bancada) 
 
 **Outros**
