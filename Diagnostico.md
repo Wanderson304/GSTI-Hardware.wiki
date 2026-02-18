@@ -5,3 +5,4 @@
 [COMO ANALISAR UM NOTEBOOK QUE LIGA E NÃO DÁ VÍDEO PASSO A PASSO](https://www.youtube.com/watch?v=CMen_NHf3e4) <br>
 [NOTEBOOK LIGANDO SÓ DE CONECTAR O CARREGADOR. ENTENDA O MOTIVO E RESOLVA!](https://www.youtube.com/watch?v=LahEPsblGdA) <br>
 [Notebook ligando só de conectar o carregador porém sem gerar imagem. Lenovo V15 G2-ITL](https://www.youtube.com/watch?v=OSR9Ckel0Yo) <br>
+[Reparo notebook DELL Inspiron 14-3421 e LENOVO ideapad 310](https://www.youtube.com/watch?v=rxHtGgmGU-4) <br>
