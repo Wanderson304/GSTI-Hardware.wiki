@@ -8,6 +8,7 @@
 [Aula 03 - Identificando Defeitos na Prática](https://www.youtube.com/watch?v=_2A5zGgVegQ) <br>
 [REPAROS E CONSERTO DE PLACA MÃE](https://www.youtube.com/watch?v=THD-wMeNlYc&list=PLk4Gdjqho3oUgSyS_M6QfpOj86q1SPc2x) <br>
 [CONSERTO NOTEBOOK PLACA MAE DE NOTEBOOK](https://www.youtube.com/watch?v=IO3ZxSHgYUM&list=PLk4Gdjqho3oVf69ktowxDZZjqKHtVV0Wk) <br>
+[Reparos de placas - Avançado](https://www.youtube.com/playlist?list=PLQzSlcwsXGFtuTsFQoe7wkzJDRWfcn8LG) - [[BASE]] <br>
 
 [Reparar Placa Mãe de Notebook a Partir Do Zero](https://segredosdosnotebooks.com.br/treinamento-oficial/) - [[BASE]] <br> 
 [Comprar o Curso de Pacote de videos de reparo de placa Mãe](https://www.instagram.com/icinf0/?hl=pt-br) <br>
