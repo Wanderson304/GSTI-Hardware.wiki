@@ -8,3 +8,4 @@
 [Reparo notebook DELL Inspiron 14-3421 e LENOVO ideapad 310](https://www.youtube.com/watch?v=rxHtGgmGU-4) <br>
 [DOMINGO SEM CORTES - Notebook Lenovo Ideapad S145 15API não liga](https://www.youtube.com/watch?v=YbKNndcYw7c) <br>
 [Notebook Samsung RV415, liga mas não dá imagem](https://www.youtube.com/watch?v=oTV26CjoZhg) <br>
+[Uma verdadeira batalha na bancada! Placa samsung RV415 ligando sem imagem após ficar guardado](https://www.youtube.com/watch?v=yYLHNrXjxCU) <br>
