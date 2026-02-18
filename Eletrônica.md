@@ -9,4 +9,4 @@ Siga para [Formação Fonte de Bancada](https://github.com/Wanderson304/GSTI-Har
 
 **Outros**
 
-????
+[Tudo o que você precisa saber sobre tensões secundárias em notebooks](https://www.youtube.com/watch?v=5BlkAcBQEbI) <br>
