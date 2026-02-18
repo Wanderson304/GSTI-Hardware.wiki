@@ -4,3 +4,4 @@
 [Segredos dos Notebooks](https://www.youtube.com/@SegredosDosNotebooks) <br>
 [Magnata Silva](https://www.youtube.com/@MagnataSilva) - Foco em placa mãe <br>
 [Tecflix](https://joaotec.com.br/plataforma-tecflix-oferta/?fbclid=PAZXh0bgNhZW0CMTEAAadWiqyTEpf6pJKHx3L-HfwT3bcXpUhc81r-tMfCdxFZyMwtvmfDvW4wENKa5A_aem_Lmi-2ZlBZMDGLeemZ31JjA) - Assinar quando poder <br>
+[JTS Informática](https://www.youtube.com/@jtsinfo) - Mão na massa <br>
