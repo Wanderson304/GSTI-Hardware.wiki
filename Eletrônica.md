@@ -6,6 +6,7 @@
 [Curso eletrônica básica](https://www.youtube.com/playlist?list=PLUnZzYsKdghvoZ8mYE9ejhtTQ3BjaxJme) <br> 
 [Curso esquema elétrico](https://www.youtube.com/watch?v=hFi6Y9ecvZ8&list=PLN29t0aXLwSqO3n_RuuneiAjFOGvlHiFD) <br>
 [Curso de eletrônica - Básico](https://www.estudandoeletronica.com.br/) <br>
+[AS Tensões do processador e suas funções](https://www.youtube.com/watch?v=Zp5xeyEEbuI) <br>
 
 [AULA 1 - ELETRÔNICA 4X: POR ONDE COMEÇAR QUALQUER REPARO](https://www.youtube.com/watch?v=WpoqhxbFacE) <br>
 [AULA 2 - ELETRÔNICA 4X: ESQUEMAS ELÉTRICOS - COMO CONSERGUIR LER E INTERPRETAR](https://www.youtube.com/watch?v=OgTQ7ooaKv4) <br>
