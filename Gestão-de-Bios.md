@@ -11,4 +11,5 @@ Siga para [Formação](https://github.com/Wanderson304/GSTI-Hardware/wiki/00-%E2
 
 **Outros**
 
+[Gravação de bios e limpeza de ME](https://www.youtube.com/watch?v=QUBLxKIlf44) <br>
 [Notebook HP G42-220BR não liga? A Kingtech resolve](https://www.youtube.com/watch?v=0siQcPFR280) <br>
