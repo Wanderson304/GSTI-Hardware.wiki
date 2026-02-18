@@ -30,6 +30,7 @@
 [Baixar ESquemas de placa mãe](https://diskrekuperar.com.br/pages/downloads-gratis-secao-esquemas-eletricos?srsltid=AfmBOorGC2d-MHS_t_myL23pPCRWtyKtjuZzwxzJ_ceOj3_ypi-E5672) - [[TOP]] <br>
 [Baixar ESQUEMA DE PLACA Na Internet - SIGA ESTE PASSO a PASSO no Site ELEKTROTANYA! Eletronica Facil](https://www.youtube.com/watch?v=FD2Euxk7GV4) <br>
 [Esquema de Placa Eletronica - Como Baixar em 4 PASSOS? Eletronica Facil](https://www.youtube.com/watch?v=E-9trg92q2k) <br>
+[Notebook hp não liga. Análise com uso de esquema elétrico. Vídeos futuros no canal serão todos assim](https://www.youtube.com/watch?v=HEd9t4M7jfg) <br>
 
 [ACHE QUALQUER ESQUEMA DE PLACA em 1 Minuto (com ChatGPT) - Eletronica Facil](https://www.youtube.com/watch?v=N8KgT_8qVDo) - [[BASE]] <br>
 [Curso de Leitura e Interpretação de Esquemas Elétricos da Disk Rekuperar](https://diskrekuperar.com.br/products/acesso-online-ao-curso-de-leitura-e-interpretacao-de-esquemas-eletricos-da-disk-rekuperar) - [[BASE]] <br>
