@@ -35,4 +35,5 @@
 [Como Trocar a Tela de um NoteBook - Aula Professor Daniel](https://www.youtube.com/watch?v=_XJN78sujJk) <br>
 [Reparos de notebooks na bancada](https://www.youtube.com/playlist?list=PLkS_SZsUwtphPhI6qBQz8KjADlCgewUjQ) <br>
 [Reparo de conserto de placa Mãe](https://www.youtube.com/watch?v=THD-wMeNlYc&list=PLk4Gdjqho3oUgSyS_M6QfpOj86q1SPc2x) <br>
+[Reparo notebook DELL Inspiron 14-3421 e LENOVO ideapad 310](https://www.youtube.com/watch?v=rxHtGgmGU-4) <br>
 [Desvendando o reparo de notebook, sem esquema elétrico](https://www.youtube.com/watch?v=BJ3TQlEWDwQ) <br>
