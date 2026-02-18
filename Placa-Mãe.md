@@ -1,5 +1,6 @@
 **Placa Mãe**
 
+[TUDO o que você precisa saber sobre PLACA-MÃE em 2026 (Aulão Completo)](https://www.youtube.com/watch?v=AeKjErjh_0M) <br>
 [NÃO Consegue Entender o Funcionamento de PLACAS ELETRÔNICAS? Comece Agora - Eletronica Facil](https://www.youtube.com/watch?v=T3t95Odu10Q) <br> 
 [Aprenda Como Reparar Uma Placa Mãe de Computador Passo a Passo](https://www.youtube.com/watch?v=2kwYFrj6Hpg) <br>
 [Reparo De Placa Mãe Agora?](https://www.youtube.com/watch?v=rAumlMtkBqA) <br>
