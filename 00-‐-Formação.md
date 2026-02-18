@@ -2,6 +2,7 @@
 
 [Manutenção de NoteBook](https://www.youtube.com/watch?v=1zvoHU-oRv4&list=PLrhGs9QBzk760X-Pqys6934PFki5cLkwl) - Aula 13 - ... <br>
 [Manutenção de NoteBook II](https://cursonotebook.com.br/) <br>
+[Reparos Lucrativos (Mini Curso)](https://members.kiwify.com/?club=1b687864-2c63-4d76-aeb6-c72a34b5ab03) - Associado ao e-maail ca-scudo - [[Já está pago]] <br>
 [Formação Multimetro](https://github.com/Wanderson304/GSTI-Hardware/wiki/Multimetro) <br>
 
 [Formação Eletronica](https://github.com/Wanderson304/GSTI-Hardware/wiki/Eletr%C3%B4nica) <br>
@@ -13,9 +14,7 @@
 [Formação Placa Mãe](https://github.com/Wanderson304/GSTI-Hardware/wiki/Placa-M%C3%A3e) <br>
 
 [Formação Fonte de bancada](https://github.com/Wanderson304/GSTI-Hardware/wiki/Fonte-de-Bancada) <br>
-[Reparos Lucrativos (Mini Curso)](https://members.kiwify.com/?club=1b687864-2c63-4d76-aeb6-c72a34b5ab03) - Associado ao e-maail ca-scudo - [[Já está pago]] <br>
 [ANÁLISE DE CIRCUITO DE PLACA MÃE](https://www.youtube.com/watch?v=4OTydvG0BVo&list=PLk4Gdjqho3oWHpb2nie1ig6QDnO54QJo-) <br>
-
 [Formação Bios](https://github.com/Wanderson304/GSTI-Hardware/wiki/Gest%C3%A3o-de-Bios) <br>
 
 [Academia do Hardwar](https://www.academiadohardware.com/?fbclid=IwAR3ZEx49ENLS92qCWTpbp7dix_CMoeYrG59ihV6YgHk-BdTjyaqPFy8rsrA) <br>
