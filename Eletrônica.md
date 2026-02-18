@@ -14,11 +14,11 @@
 [AULA 2 - ELETRÔNICA 4X: ESQUEMAS ELÉTRICOS - COMO CONSERGUIR LER E INTERPRETAR](https://www.youtube.com/watch?v=OgTQ7ooaKv4) <br>
 [AULA 3 - ELETRÔNICA 4X: ANÁLISE AVANÇADA DE CIRCUITOS E COMPONENTES](https://www.youtube.com/watch?v=q_NS2BrbrXw) <br>
 [AULA 4 - ELETRÔNICA 4X: COMO FAZER REPAROS SEM ESQUEMA ELÉTRICO?](https://www.youtube.com/watch?v=dIuQqWOzZew) <br>
+[Curso de eletrônica - BASE DE CONHECIMENTO](https://www.youtube.com/watch?v=JTSAtOZfwWI&list=PLrgqBaEMJJEjMedEe3YDXSwBN6wdeequD) - [[BASE]] - Maratona<br>
 
 Siga para [Formação Fonte de Bancada](https://github.com/Wanderson304/GSTI-Hardware/wiki/Fonte-de-Bancada) 
 
 **Outros**
 
-[Curso de eletrônica - BASE DE CONHECIMENTO](https://www.youtube.com/watch?v=JTSAtOZfwWI&list=PLrgqBaEMJJEjMedEe3YDXSwBN6wdeequD) - [[BASE]] - Maratona<br>
 [Tudo o que você precisa saber sobre tensões secundárias em notebooks](https://www.youtube.com/watch?v=5BlkAcBQEbI) <br>
 [Desvendando o circuito LVDS: Dicas e truques para solucionar problemas](https://www.youtube.com/watch?v=c3LHTAYemQI) <br>
