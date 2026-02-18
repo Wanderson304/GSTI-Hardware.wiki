@@ -1,5 +1,6 @@
 **Sites e Blogs**
 
+[Disk Rekuperar](https://www.youtube.com/@DiskRekuperar) - Mão na massa <br>
 [CoAndreCisp](https://www.youtube.com/channel/UCRoCjwZmCREVTsm97etlXaw) <br>
 [Segredos dos Notebooks](https://www.youtube.com/@SegredosDosNotebooks) <br>
 [Magnata Silva](https://www.youtube.com/@MagnataSilva) - Foco em placa mãe <br>
