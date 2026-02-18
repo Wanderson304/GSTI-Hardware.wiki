@@ -21,12 +21,6 @@
 [Academia do Hardwar](https://www.academiadohardware.com/?fbclid=IwAR3ZEx49ENLS92qCWTpbp7dix_CMoeYrG59ihV6YgHk-BdTjyaqPFy8rsrA) <br>
 [Curso Viver de Assistência Técnica](https://hotmart.com/pt-br/marketplace/produtos/curso-viver-de-assistencia-tecnica/C83124773X) <br>
 
-**Outros**
-
-[Como Trocar a Tela de um NoteBook - Aula Professor Daniel](https://www.youtube.com/watch?v=_XJN78sujJk) <br>
-[Reparos de notebooks na bancada](https://www.youtube.com/playlist?list=PLkS_SZsUwtphPhI6qBQz8KjADlCgewUjQ) <br>
-[Reparo de conserto de placa Mãe](https://www.youtube.com/watch?v=THD-wMeNlYc&list=PLk4Gdjqho3oUgSyS_M6QfpOj86q1SPc2x) <br>
-
 **Dicas rápidas**
 
 [DICAS RÁPIDAS](https://www.youtube.com/playlist?list=PLN29t0aXLwSrHdlu-XFbwwRuXcI8lY_Gn) - [[Várias dicas]] <br>
@@ -35,3 +29,10 @@
 **Séries**
 
 [Reparo e Manutenção de Notebook](https://www.youtube.com/watch?v=2VOWa0rS8FI&list=PLN29t0aXLwSpCZ_jdyp4Vu0wq8GoojBzL) - [[BASE]] <br>
+
+**Outros**
+
+[Como Trocar a Tela de um NoteBook - Aula Professor Daniel](https://www.youtube.com/watch?v=_XJN78sujJk) <br>
+[Reparos de notebooks na bancada](https://www.youtube.com/playlist?list=PLkS_SZsUwtphPhI6qBQz8KjADlCgewUjQ) <br>
+[Reparo de conserto de placa Mãe](https://www.youtube.com/watch?v=THD-wMeNlYc&list=PLk4Gdjqho3oUgSyS_M6QfpOj86q1SPc2x) <br>
+[Desvendando o reparo de notebook, sem esquema elétrico](https://www.youtube.com/watch?v=BJ3TQlEWDwQ) <br>
