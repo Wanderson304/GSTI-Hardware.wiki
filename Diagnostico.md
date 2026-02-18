@@ -9,3 +9,4 @@
 [DOMINGO SEM CORTES - Notebook Lenovo Ideapad S145 15API não liga](https://www.youtube.com/watch?v=YbKNndcYw7c) <br>
 [Notebook Samsung RV415, liga mas não dá imagem](https://www.youtube.com/watch?v=oTV26CjoZhg) <br>
 [Uma verdadeira batalha na bancada! Placa samsung RV415 ligando sem imagem após ficar guardado](https://www.youtube.com/watch?v=yYLHNrXjxCU) <br>
+[LIVE - NOTEBOOK NÃO LIGA NADA | COMO INICIAR O DIAGNÓSTICO E ENCONTRAR O DEFEITO](https://www.youtube.com/watch?v=VTAxZpo3O9M) <br>
