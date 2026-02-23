@@ -34,6 +34,7 @@
 [Notebook hp não liga. Análise com uso de esquema elétrico. Vídeos futuros no canal serão todos assim](https://www.youtube.com/watch?v=HEd9t4M7jfg) <br>
 
 [ACHE QUALQUER ESQUEMA DE PLACA em 1 Minuto (com ChatGPT) - Eletronica Facil](https://www.youtube.com/watch?v=N8KgT_8qVDo) - [[BASE]] <br>
+[COMO LER ESQUEMA E FAZER O Primeiro Teste Energizado da PLACA? - Eletronica Facil](https://www.youtube.com/watch?v=vKXOHAM0gpA) - [[BASE]] 
 [Curso de Leitura e Interpretação de Esquemas Elétricos da Disk Rekuperar](https://diskrekuperar.com.br/products/acesso-online-ao-curso-de-leitura-e-interpretacao-de-esquemas-eletricos-da-disk-rekuperar) - [[BASE]] <br>
 
 Siga para [Formação](https://github.com/Wanderson304/GSTI-Hardware/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
