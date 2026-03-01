@@ -15,9 +15,10 @@ _**Carcaça**_
 _**Teclado**_
 
 [COMO TROCAR O TECLADO DE NOTEBOOK QUALQUER MODELO](https://www.youtube.com/watch?v=dvzwGU1pMlw) <br>
-[????]() <br>
-[????]() <br>
-[????]() <br>
+[Troca de teclado arrebitado | Notebook Acer A515-51G](https://www.youtube.com/watch?v=NxtNJ48DwvY) <br>
+[COMO TROCAR TECLADO INTERNO DE NOTEBOOK REBITADO LINHA E5 ACER , POSITIVO SAMSUNG E OUTROS MODELOS](https://www.youtube.com/watch?v=imz5lUj2xsE) <br>
+[BIZARRO! Teclado Rebitado Que Sai Por Cima | Como Trocar Teclado Do Notebook Acer Aspire V5 E5-471](https://www.youtube.com/watch?v=jk50wWcrhV0) <br>
+[[ LIVE] TROCA DE TECLADO REBITADO DE NOTEBOOK ACER A515-52](https://www.youtube.com/watch?v=fyJEL-KskqY) <br>
 
 _**Memórias**_
 
