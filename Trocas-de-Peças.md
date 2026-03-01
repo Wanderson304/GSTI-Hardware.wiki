@@ -14,6 +14,8 @@ _**Carcaça**_
 
 _**Teclado**_
 
+[COMO TROCAR O TECLADO DE NOTEBOOK QUALQUER MODELO](https://www.youtube.com/watch?v=dvzwGU1pMlw) <br>
+[????]() <br>
 [????]() <br>
 [????]() <br>
 
