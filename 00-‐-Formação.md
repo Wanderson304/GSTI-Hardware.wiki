@@ -1,7 +1,7 @@
 **Formação**
 
-[Manutenção de NoteBook](https://www.youtube.com/watch?v=1zvoHU-oRv4&list=PLrhGs9QBzk760X-Pqys6934PFki5cLkwl) - Aula 20 - ... <br>
-[Manutenção de NoteBook II](https://cursonotebook.com.br/) <br>
+[Manutenção de NoteBook](https://www.youtube.com/watch?v=1zvoHU-oRv4&list=PLrhGs9QBzk760X-Pqys6934PFki5cLkwl) - OK<br>
+[Manutenção de NoteBook II](https://cursonotebook.com.br/) - ... <br>
 [Reparos Lucrativos (Mini Curso)](https://members.kiwify.com/?club=1b687864-2c63-4d76-aeb6-c72a34b5ab03) - Associado ao e-maail ca-scudo - [[Já está pago]] <br>
 [Formação Multimetro](https://github.com/Wanderson304/GSTI-Hardware/wiki/Multimetro) <br>
 
