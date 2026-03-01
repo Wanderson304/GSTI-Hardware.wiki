@@ -35,3 +35,8 @@
 **Ferramentas de Clonagem**
 
 [????]() <br>
+
+===================================================================
+
+<img width="1052" height="516" alt="image" src="https://github.com/user-attachments/assets/3be3d215-12d3-4594-b75e-23fab42f7769" />
+Schema de partição <br>
