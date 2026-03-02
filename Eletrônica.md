@@ -26,3 +26,4 @@ Siga para [Formação Fonte de Bancada](https://github.com/Wanderson304/GSTI-Har
 
 [Tudo o que você precisa saber sobre tensões secundárias em notebooks](https://www.youtube.com/watch?v=5BlkAcBQEbI) <br>
 [Desvendando o circuito LVDS: Dicas e truques para solucionar problemas](https://www.youtube.com/watch?v=c3LHTAYemQI) <br>
+[Como testar componentes eletrônicos!!](https://www.youtube.com/watch?v=qgzzU2021XU) <br>
