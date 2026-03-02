@@ -1,6 +1,6 @@
 **Multimetro**
 
-[Aprenda como usar o Multímetro Digital na Prática](https://www.youtube.com/watch?v=u4W93w8FxJQ) <br>
+[Aprenda como usar o Multímetro Digital na Prática](https://www.youtube.com/watch?v=u4W93w8FxJQ) - OK<br>
 [APRENDA a Usar o MULTIMETRO - Passo a passo](https://www.youtube.com/watch?v=xUYan9Nzj6E) <br>
 [Uso do multímetro para medições em uma placa-mãe - 1](https://www.youtube.com/watch?v=AWuTepR4l08) <br/>
 [Uso Básico do Multímetro para Técnico em Informática ](https://www.youtube.com/watch?v=8Q9kFVrWCkE) <br>
