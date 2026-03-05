@@ -31,6 +31,10 @@ Associado a [Windows 10](https://github.com/Wanderson304/Windows-10/wiki/1.0-For
 
 [Reparo e Manutenção de Notebook](https://www.youtube.com/watch?v=2VOWa0rS8FI&list=PLN29t0aXLwSpCZ_jdyp4Vu0wq8GoojBzL) - [[BASE]] <br>
 
+**Outros - Cursos**
+
+[Starnote](https://starnote.online/) <br>
+
 **Outros**
 
 [Como Trocar a Tela de um NoteBook - Aula Professor Daniel](https://www.youtube.com/watch?v=_XJN78sujJk) <br>
