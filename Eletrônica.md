@@ -28,4 +28,4 @@ Siga para [Formação Fonte de Bancada](https://github.com/Wanderson304/GSTI-Har
 [Desvendando o circuito LVDS: Dicas e truques para solucionar problemas](https://www.youtube.com/watch?v=c3LHTAYemQI) <br>
 [Como testar componentes eletrônicos!!](https://www.youtube.com/watch?v=qgzzU2021XU) <br>
 [Medir tensão ou queda de tensão? Qual a melhor técnica para chegar ao diagnóstico?](https://www.youtube.com/watch?v=QZloz2cnoSE) - [[BASE]] <br>
-[Análise de circuitos através da queda de tensão nos resistores - parte 01](https://www.youtube.com/watch?v=hkKMosgzciE) <br>
+[Análise de circuitos através da queda de tensão nos resistores - parte 01](https://www.youtube.com/watch?v=hkKMosgzciE) - [[BASE]] <br>
