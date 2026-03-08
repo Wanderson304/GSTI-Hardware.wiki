@@ -33,7 +33,7 @@ Associado a [Windows 10](https://github.com/Wanderson304/Windows-10/wiki/1.0-For
 
 **Outros - Cursos**
 
-[Starnote](https://starnote.online/) - Reparos e gestão <br>
+[Starnote](https://starnote.online/) - Reparos de carcaça e gestão <br>
 
 **Outros**
 
