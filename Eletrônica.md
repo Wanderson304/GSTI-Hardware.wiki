@@ -4,7 +4,7 @@
 
 [Como Funcionam os 18 Componentes Eletrônicos Mais Importantes da Eletrônica | INETEC](https://www.youtube.com/watch?v=a-l4tGfis0Q) - OK <br>
 [Simbologia dos Componentes Eletrônicos](https://www.youtube.com/watch?v=0XmF7CTQJ6E) - [[BASE]] - OK <br>
-[CURSO ELETRONICA APLICADA](https://www.youtube.com/playlist?list=PLsq1_XLYWVXlY5dC6pTErodHCY2r2EbRL) - Aula 04 - ... <br>
+[CURSO ELETRONICA APLICADA](https://www.youtube.com/playlist?list=PLsq1_XLYWVXlY5dC6pTErodHCY2r2EbRL) - Aula 06 - ... <br>
 [Símbolos esquemáticos básicos](https://www.electronics-tutorials.ws/resources/basic-schematic-symbols.html) - [[BASE]] <br>
 
 [Curso eletrônica básica](https://www.youtube.com/playlist?list=PLUnZzYsKdghvoZ8mYE9ejhtTQ3BjaxJme) <br> 
