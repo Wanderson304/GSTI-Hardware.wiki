@@ -6,6 +6,7 @@
 [Simbologia dos Componentes Eletrônicos](https://www.youtube.com/watch?v=0XmF7CTQJ6E) - [[BASE]] - OK <br>
 [Símbolos esquemáticos básicos](https://www.electronics-tutorials.ws/resources/basic-schematic-symbols.html) - [[BASE]] - OK <br>
 [CURSO ELETRONICA APLICADA](https://www.youtube.com/playlist?list=PLsq1_XLYWVXlY5dC6pTErodHCY2r2EbRL) - [[BASE]] - Aula 08 - ... <br>
+[Componentes Eletrônicos em Detalhes](https://www.youtube.com/watch?v=Ju9CURcYpMU&list=PLEpBerdY1nQuTB_sTwk4l8kt10YZDVVp6) - [[BASE]]<br>
 [Curso de Eletrônica Fácil e Prático](https://www.youtube.com/playlist?list=PLEpBerdY1nQvMz5WVfNA6xsQRE8BA9aEU) - [[BASE]]<br>
 
 [Curso eletrônica básica](https://www.youtube.com/playlist?list=PLUnZzYsKdghvoZ8mYE9ejhtTQ3BjaxJme) <br> 
