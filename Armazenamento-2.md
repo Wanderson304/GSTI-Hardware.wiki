@@ -1,3 +1,8 @@
+**Armazenamento**
+
+[Clonando HD para SSD ou HD na prática! -Transferir Windows para SSD sem formatar](https://www.youtube.com/watch?v=JGmoghbUeys) <br>
+[TUTORIAL - COMO CLONAR FÁCIL SEU SISTEMA PARA OUTRO ARMAZENAMENTO SSD, HD OU NVME](https://www.youtube.com/watch?v=e0IdfKoH004) - TOP <br>
+
 **SSD**
 
 [SSD para HD: Como CLONAR, instalar o Windows e particionar. GUIA passo a passo e dicas](https://www.youtube.com/watch?v=aMkKle3_ijI) <br> 
