@@ -1,5 +1,7 @@
 **Armazenamento**
 
+Associado a [Gestao de Storage](https://github.com/Wanderson304/GSTI-Gestao-de-Storage/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
+
 [Clonando HD para SSD ou HD na prática! -Transferir Windows para SSD sem formatar](https://www.youtube.com/watch?v=JGmoghbUeys) <br>
 [TUTORIAL - COMO CLONAR FÁCIL SEU SISTEMA PARA OUTRO ARMAZENAMENTO SSD, HD OU NVME](https://www.youtube.com/watch?v=e0IdfKoH004) - TOP <br>
 
