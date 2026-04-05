@@ -12,3 +12,4 @@ Consulte a lista de ferramentas [AQUI](https://myaccount.mercadolivre.com.br/boo
 [Testador Plug Speaker Bip Bios Placa Mãe Pc Computador Desktop](https://www.mercadolivre.com.br/kit-com-3-bip-speaker-bios-placa-me-pc-computador-desktop/p/MLB2060579529#polycard_client=search-desktop&search_layout=grid&position=6&type=product&tracking_id=1935a2c1-2978-4401-ac96-b032b8c51579&wid=MLB4399526239&sid=search) - Obrigatório <br>
 [Limpador de metais]() - Para limpar cobre. base de dicipador <br> 
 [Mini compressor]() - Limpar cooler e estação de resfriamento <br>
+[Spray limpa contato]() - limpar contato de memoria e encaixe <br>
