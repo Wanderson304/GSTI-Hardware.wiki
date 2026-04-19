@@ -13,4 +13,4 @@ Consulte a lista de ferramentas [AQUI](https://myaccount.mercadolivre.com.br/boo
 [Limpador de metais]() - Para limpar cobre. base de dicipador <br> 
 [Mini compressor]() - Limpar cooler e estação de resfriamento <br>
 [Spray limpa contato]() - limpar contato de memoria e encaixe <br>
-[Solda em pasta](https://www.mercadolivre.com.br/solda-em-pasta-mechanic-seringa-bga-smd-xgz40-sn63pb37-35g/p/MLB27050307#polycard_client=search-desktop&search_layout=grid&position=6&type=product&tracking_id=e3bc6d40-d108-4187-be91-dcace726f0c5&wid=MLB5517699054&sid=search) - Para remover componentes<br>
+[Solda em pasta](https://www.mercadolivre.com.br/kit-3-fluxo-implastec-pastoso-seringa-10g-rma-233-cor-amarelo/p/MLB49075326#polycard_client=recommendations_home_navigation-recommendations&reco_backend=machinalis-homes-univb-equivalent-offer&wid=MLB5735520054&reco_client=home_navigation-recommendations&reco_item_pos=5&reco_backend_type=function&reco_id=1ff2e5a7-8b26-4324-acbc-f50a52189616&sid=recos&c_id=/home/navigation-recommendations/element&c_uid=cb5f1811-9ad4-4674-9ad9-65a038b2f533) - Para remover componentes<br>
