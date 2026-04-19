@@ -13,3 +13,4 @@ Consulte a lista de ferramentas [AQUI](https://myaccount.mercadolivre.com.br/boo
 [Limpador de metais]() - Para limpar cobre. base de dicipador <br> 
 [Mini compressor]() - Limpar cooler e estação de resfriamento <br>
 [Spray limpa contato]() - limpar contato de memoria e encaixe <br>
+[Solda em pasta](https://www.mercadolivre.com.br/solda-em-pasta-mechanic-seringa-bga-smd-xgz40-sn63pb37-35g/p/MLB27050307#polycard_client=search-desktop&search_layout=grid&position=6&type=product&tracking_id=e3bc6d40-d108-4187-be91-dcace726f0c5&wid=MLB5517699054&sid=search) - Para remover componentes<br>
