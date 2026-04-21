@@ -18,7 +18,7 @@
 **Impressora multifuncional Epson Ecotank L6270** - [[Opção de compra]] 
 
 [L6270 ou L6490 | QUAL A MELHOR ESCOLHA](https://www.youtube.com/watch?v=85Ud27keLMQ) <br>
-[Impressora multifuncional Epson Ecotank L6270](https://www.mercadolivre.com.br/impressora-multifuncional-epson-ecotank-l6270-adf-duplex-wifi/p/MLB21344523#polycard_client=search-desktop&search_layout=grid&position=1&type=product&tracking_id=3663f1fb-2bed-4e90-9a60-477439821bed&wid=MLB5214509540&sid=search) <br>
+[Impressora multifuncional Epson Ecotank L6270](https://www.mercadolivre.com.br/impressora-multifuncional-epson-ecotank-l6270-adf-duplex-wifi/p/MLB21344523?pdp_filters=item_id%3AMLB5214509540&from=gshop&matt_tool=66719206&matt_word=&matt_source=google&matt_campaign_id=23440873632&matt_ad_group_id=194474630834&matt_match_type=&matt_network=g&matt_device=c&matt_creative=792396421651&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=735098639&matt_product_id=MLB21344523-product&matt_product_partition_id=2455936012250&matt_target_id=aud-1966009190540:pla-2455936012250&cq_src=google_ads&cq_cmp=23440873632&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=23440873632&gbraid=0AAAAAD93qcDnn0HNwb9LY4-A7XbX3D97E&gclid=CjwKCAjwwJzPBhBREiwAJfHRnR8Jq-ofOxyvFERvTAeDwuiRAou-zES4M_HxF8oLEfL0kZrd80JktBoCNlQQAvD_BwE) <br>
 
 **Impressora Multifuncional Colorida Ecotank Epson L6490 Wi-fi Preto**
 
