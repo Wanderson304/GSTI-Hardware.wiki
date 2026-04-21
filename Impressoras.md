@@ -15,6 +15,11 @@
 [Como IMPRIMIR no PAPEL FOTOGRÁFICO na impressora Epson L3250 L4260 e similares](https://www.youtube.com/watch?v=Bx-NEU5PZJ4) <br>
 [Quando abastecer a impressora EPSON L3250](https://www.youtube.com/shorts/4qw2FYIVi78) <br>
 
+**Impressora multifuncional Epson Ecotank L6270** - [[Opção de compra]] 
+
+[L6270 ou L6490 | QUAL A MELHOR ESCOLHA](https://www.youtube.com/watch?v=85Ud27keLMQ) <br>
+[Impressora multifuncional Epson Ecotank L6270](https://www.mercadolivre.com.br/impressora-multifuncional-epson-ecotank-l6270-adf-duplex-wifi/p/MLB21344523#polycard_client=search-desktop&search_layout=grid&position=1&type=product&tracking_id=3663f1fb-2bed-4e90-9a60-477439821bed&wid=MLB5214509540&sid=search) <br>
+
 **Impressora Multifuncional Colorida Ecotank Epson L6490 Wi-fi Preto**
 
 [Impressora Multifuncional Epson Ecotank L6490 Overview](https://www.youtube.com/watch?v=vajAxsUOKM0) <br>
