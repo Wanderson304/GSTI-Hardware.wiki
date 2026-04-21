@@ -47,3 +47,8 @@
 [Desbloqueio e instalação e Bulk](https://mxaprint.com.br/) - [[Empresa]] <br>
 [Impressora Epson Workforce Pro Wf-c5810](https://www.mercadolivre.com.br/impressora-epson-workforce-pro-wfc5810/up/MLBU3744652122) - [[Opção de compra]] <br>
 
+**Outros**
+
+**Precisa ter duas impressoras coloridas:** <br>
+_1 Com tinta Corante Para fotos e trabalhos com melhor qualidade_ <br>
+_1 Com tinta Pigmentada para uso geral_ <br>
