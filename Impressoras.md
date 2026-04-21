@@ -39,9 +39,7 @@
 **Impressora Impressora Epson Workforce Pro Wf-c5810** - [[Uso Profissional]] <br>
 
 [30 dias com a WF C5810 Desbloqueada - 12mil impressões depois - Gráfica Rapida - Analise e Teste](https://www.youtube.com/watch?v=8PG-sOtA7fU) <br>
-[Unboxing e Inicialização da Impressora Epson WF-C5810](https://www.youtube.com/watch?v=kj9IaiEFVww) 
-
-[]() 
-[]() 
+[Unboxing e Inicialização da Impressora Epson WF-C5810](https://www.youtube.com/watch?v=kj9IaiEFVww) <br>
+[Desbloqueio e instalação e Bulk](https://mxaprint.com.br/) - [[Empresa]] <br>
 [Impressora Epson Workforce Pro Wf-c5810](https://www.mercadolivre.com.br/impressora-epson-workforce-pro-wfc5810/up/MLBU3744652122) - [[Opção de compra]] <br>
 
