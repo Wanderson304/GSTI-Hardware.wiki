@@ -15,10 +15,10 @@
 [Como IMPRIMIR no PAPEL FOTOGRÁFICO na impressora Epson L3250 L4260 e similares](https://www.youtube.com/watch?v=Bx-NEU5PZJ4) <br>
 [Quando abastecer a impressora EPSON L3250](https://www.youtube.com/shorts/4qw2FYIVi78) <br>
 
-**Impressora multifuncional Epson Ecotank L6270** - [[Opção de compra]] 
+**Impressora multifuncional Epson Ecotank L6270** 
 
 [L6270 ou L6490 | QUAL A MELHOR ESCOLHA](https://www.youtube.com/watch?v=85Ud27keLMQ) <br>
-[Impressora multifuncional Epson Ecotank L6270](https://www.mercadolivre.com.br/impressora-multifuncional-epson-ecotank-l6270-adf-duplex-wifi/p/MLB21344523#polycard_client=search-desktop&search_layout=grid&position=1&type=product&tracking_id=40fb42c6-144f-41e0-9885-399d40c79ce4&wid=MLB5214509540&sid=search) - [[Opção de compra]]  <br>
+[Impressora multifuncional Epson Ecotank L6270](https://www.mercadolivre.com.br/impressora-multifuncional-epson-ecotank-l6270-adf-duplex-wifi/p/MLB21344523#polycard_client=search-desktop&search_layout=grid&position=1&type=product&tracking_id=40fb42c6-144f-41e0-9885-399d40c79ce4&wid=MLB5214509540&sid=search) <br>
 
 **Impressora Multifuncional Colorida Ecotank Epson L6490 Wi-fi Preto**
 
@@ -31,7 +31,7 @@
 [Impressora CANON G3110](https://produto.mercadolivre.com.br/MLB-5216210666-impressora-multifuncional-colorida-canon-pixmag3110-127220v-_JM?variation=182498039392#source=shopping_cart) <br>
 [Configurando impressora Série G3010 / G3110 / G3111 - Windows](https://www.youtube.com/watch?v=s3dxGU2JgBE) <br>
 
-**BROTHER DCP-T530DW**
+**BROTHER DCP-T530DW** - [[Opção de compra]] 
 
 [EPSON L4260 vs BROTHER DCP-T530DW: Por que Troquei de Impressora?](https://www.youtube.com/watch?v=ZMP1tjDZBU0&t=373s) <br>
 [Impressora Multifuncional Brother Dcpt530dw Tank Wifi](https://www.mercadolivre.com.br/impressora-multifuncional-brother-dcpt530dw-tank-wifi/p/MLB45288040?matt_event_ts=1776808874534&matt_d2id=4806ca0a-32ba-4786-84cf-2c3592d19b6c&matt_tracing_id=adba8c35-d0f8-4908-8150-7b085eedbd87#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=365d0e3f-f9b5-4c81-9ffb-cb1baf9007e9&tracking_id=108a9d26-82ee-4fb6-8dbb-fe525652c754&wid=MLB5307395922&sid=recos&c_id=/home/card-featured/element&c_uid=8d438e7c-a199-4dd8-96b7-4eb061c1e043) <br>
