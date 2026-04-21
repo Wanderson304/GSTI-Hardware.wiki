@@ -15,6 +15,10 @@
 [Como IMPRIMIR no PAPEL FOTOGRÁFICO na impressora Epson L3250 L4260 e similares](https://www.youtube.com/watch?v=Bx-NEU5PZJ4) <br>
 [Quando abastecer a impressora EPSON L3250](https://www.youtube.com/shorts/4qw2FYIVi78) <br>
 
+**Impressora Multifuncional Colorida Ecotank Epson L6490 Wi-fi Preto**
+
+[Impressora Multifuncional Colorida Ecotank Epson L6490 Wi-fi Preto](https://www.mercadolivre.com.br/impressora-multifuncional-colorida-ecotank-epson-l6490-wi-fi-preto/p/MLB19844068?pdp_filters=item_id:MLB5275238654#reviews) <br>
+
 **Impressora CANON G3110**
 
 [Impressora CANON G3110](https://produto.mercadolivre.com.br/MLB-5216210666-impressora-multifuncional-colorida-canon-pixmag3110-127220v-_JM?variation=182498039392#source=shopping_cart) <br>
