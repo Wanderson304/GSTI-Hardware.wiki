@@ -17,7 +17,8 @@
 
 **Impressora Multifuncional Colorida Ecotank Epson L6490 Wi-fi Preto**
 
-[Impressora Multifuncional Colorida Ecotank Epson L6490 Wi-fi Preto](https://www.mercadolivre.com.br/impressora-multifuncional-colorida-ecotank-epson-l6490-wi-fi-preto/p/MLB19844068?pdp_filters=item_id:MLB5275238654#reviews) <br>
+[Impressora Multifuncional Epson Ecotank L6490 Overview](https://www.youtube.com/watch?v=vajAxsUOKM0) <br>
+[Impressora Multifuncional Colorida Ecotank Epson L6490 Wi-fi Preto](https://www.mercadolivre.com.br/impressora-multifuncional-colorida-ecotank-epson-l6490-wi-fi-preto/p/MLB19844068?pdp_filters=item_id:MLB5275238654#reviews) - Opção de compra<br>
 
 **Impressora CANON G3110**
 
