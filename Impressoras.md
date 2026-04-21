@@ -30,3 +30,8 @@
 
 [Impressora CANON G3110](https://produto.mercadolivre.com.br/MLB-5216210666-impressora-multifuncional-colorida-canon-pixmag3110-127220v-_JM?variation=182498039392#source=shopping_cart) <br>
 [Configurando impressora Série G3010 / G3110 / G3111 - Windows](https://www.youtube.com/watch?v=s3dxGU2JgBE) <br>
+
+**BROTHER DCP-T530DW**
+
+[EPSON L4260 vs BROTHER DCP-T530DW: Por que Troquei de Impressora?](https://www.youtube.com/watch?v=ZMP1tjDZBU0&t=373s) <br>
+[Impressora Multifuncional Brother Dcpt530dw Tank Wifi](https://www.mercadolivre.com.br/impressora-multifuncional-brother-dcpt530dw-tank-wifi/p/MLB45288040?matt_event_ts=1776808874534&matt_d2id=4806ca0a-32ba-4786-84cf-2c3592d19b6c&matt_tracing_id=adba8c35-d0f8-4908-8150-7b085eedbd87#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=365d0e3f-f9b5-4c81-9ffb-cb1baf9007e9&tracking_id=108a9d26-82ee-4fb6-8dbb-fe525652c754&wid=MLB5307395922&sid=recos&c_id=/home/card-featured/element&c_uid=8d438e7c-a199-4dd8-96b7-4eb061c1e043) <br>
