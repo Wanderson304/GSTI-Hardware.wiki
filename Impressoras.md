@@ -18,6 +18,7 @@
 **Impressora Multifuncional Colorida Ecotank Epson L6490 Wi-fi Preto**
 
 [Impressora Multifuncional Epson Ecotank L6490 Overview](https://www.youtube.com/watch?v=vajAxsUOKM0) <br>
+[L6270 ou L6490 | QUAL A MELHOR ESCOLHA](https://www.youtube.com/watch?v=85Ud27keLMQ) <br>
 [Impressora Multifuncional Colorida Ecotank Epson L6490 Wi-fi Preto](https://www.mercadolivre.com.br/impressora-multifuncional-colorida-ecotank-epson-l6490-wi-fi-preto/p/MLB19844068?pdp_filters=item_id:MLB5275238654#reviews) - Opção de compra<br>
 
 **Impressora CANON G3110**
