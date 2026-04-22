@@ -49,8 +49,11 @@
 
 **Impressora de grande formato Epson SureColor T3170 SCT3170SR cor jato de tinta** - [[Impressão grande]] <br>
 
+**Obs.** se comprar precisa instalar o Bulk <br>
+
 [Impressora de grande formato Epson SureColor T3170 SCT3170SR cor jato de tinta](https://www.mercadolivre.com.br/impressora-de-grande-formato-epson-surecolor-t3170-sct3170sr-cor-jato-de-tinta/p/MLB21721597?matt_event_ts=1776816953950&matt_d2id=4806ca0a-32ba-4786-84cf-2c3592d19b6c&matt_tracing_id=63273c4a-704a-4f74-bc44-01f37b224855#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=95206ec8-6ed2-4cbc-a453-30e0c5014876&tracking_id=af13d0c9-d56e-4cc1-9820-b9f6ba3159c1&wid=MLB5893438958&sid=recos&c_id=/home/card-featured/element&c_uid=df368f4b-3ae5-4cea-98fc-a726d23dbcf9) <br>
 [Epson T3170 Produção de Banner](https://www.youtube.com/watch?v=vKZPA2tPKyM) <br>
+[Manual Instalação Bulk Ink Caixa na Impressora Plotter Epson T3170 Desbloqueada ChipLess](https://www.youtube.com/watch?v=Yt9PaxvVNic) <br>
 
 **Fornecedores**
 
