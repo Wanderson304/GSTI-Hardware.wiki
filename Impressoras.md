@@ -47,6 +47,10 @@
 [Desbloqueio e instalação e Bulk](https://mxaprint.com.br/) - [[Empresa]] <br>
 [Impressora Epson Workforce Pro Wf-c5810](https://www.mercadolivre.com.br/impressora-epson-workforce-pro-wfc5810/up/MLBU3744652122) - [[Opção de compra]] <br>
 
+**Fornecedores**
+
+[MN Laser](https://www.instagram.com/mn_laser/?g=5) <br>
+
 **Outros**
 
 **Precisa ter duas impressoras coloridas:** <br>
