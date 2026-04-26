@@ -74,8 +74,8 @@
 
 Obs: compre o  tamanho 60cm
 
-[Bannerjet](https://loja.bannerjet.com.br/artesanato-papelaria-personalizada/5-plotter-de-recorte-bannercut-campro-craft-39cm.html) <br>
-[Bannercut](https://bannercut.com.br/plotter-de-recorte-bannercut-campro-craft/) - Venda de máquina de corte <br> 
+[Bannerjet](https://loja.bannerjet.com.br/artesanato-papelaria-personalizada/5-plotter-de-recorte-bannercut-campro-craft-39cm.html) - Compra no Boleto <br>
+[Bannercut](https://bannercut.com.br/plotter-de-recorte-bannercut-campro-craft/) - Compra <br> 
 
 [Bannercut Campro Craft](https://bannercut.com.br/plotter-de-recorte-bannercut-campro-craft/) - [[Para começar]] <br>
 [Detalhes Bannercut Campro Craft](https://bannercut.com.br/plotter-de-recorte-bannercut-campro-craft/) <br>
