@@ -70,12 +70,18 @@ Obs: compre o  tamanho 60cm
 [Overview Bannercut CamPro Craft 39cm](https://www.youtube.com/watch?v=BN2Ty-GI0Ss) <br>
 [Mostrei um Pouco da Bannercut - Produção da Semana e Inventando Moda](https://www.youtube.com/watch?v=eqB92wsuV8k) <br>
 
-[BANNERCUT CHEGOU E AGORA? PRIMEIROS PASSOS - BANNERCUT LIGHT 60CM](https://www.youtube.com/watch?v=8091iBhLNhw) <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+[BANNERCUT CHEGOU E AGORA? PRIMEIROS PASSOS - BANNERCUT LIGHT 60CM](https://www.youtube.com/watch?v=8091iBhLNhw) - [[BASE]] <br>
+[MINHA BANNERCUT CAMPRO LIGHT 60CM CHEGOU!](https://www.youtube.com/watch?v=FpH7qzfLKkE) <br>
+[COMPREI UMA BANNERCUT/ CHEGOU A NOVA FUNCIONÁRIA](https://www.youtube.com/watch?v=WgvHoQBwp_k) <br>
+[Mostrei um Pouco da Bannercut - Produção da Semana e Inventando Moda](https://www.youtube.com/watch?v=eqB92wsuV8k) <br>
+
+[Plotter de recorte Bannercut - CORTE MATRIZ](https://www.youtube.com/watch?v=DG95zZC1y1o) <br>
+[MINHA BANNERCUT CAMPRO LIGHT 60CM CHEGOU!](https://www.youtube.com/watch?v=FpH7qzfLKkE) <br>
+[FAZENDO ADESIVOS NA PLOTTER DE RECORTE BANNERCUT CAMPRO LIGHT 60CM](https://www.youtube.com/watch?v=JVjufHe1JIQ) <br>
+[Vlog e máquina de corte BANNERCUT LIGHT](https://www.youtube.com/watch?v=j-9T3N7J86o) <br>
+[Produção de MIL adesivos - Papel Couchê, Impressão Laser Konica - Corte Matriz na Bannercut](https://www.youtube.com/watch?v=nd5QP6DpzH4&t=14s) <br>
+[Produção de Adesivos - Lucro Alto - Corte Na bannercut e impressão na Konica - papel Couchê](https://www.youtube.com/watch?v=wtYHdg6JfLs) <br>
+[IMPRIMINDO PELO STUDIO E CORTANDO NA BANNERCUT - CONVERTENDO PARA SINGMASTER](https://www.youtube.com/watch?v=1ApX-nRu7kk) <br>
 
 **Impressora Plotter de recorte bannercut campro A3 Pro**
 
