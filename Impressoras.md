@@ -17,8 +17,11 @@
 
 **Impressora multifuncional Epson Ecotank L6270** 
 
+**Obs.** quando comprar precisa preparar na Prolink <br>
+
 [L6270 ou L6490 | QUAL A MELHOR ESCOLHA](https://www.youtube.com/watch?v=85Ud27keLMQ) <br>
-[Impressora multifuncional Epson Ecotank L6270](https://www.mercadolivre.com.br/impressora-multifuncional-epson-ecotank-l6270-adf-duplex-wifi/p/MLB21344523#polycard_client=search-desktop&search_layout=grid&position=1&type=product&tracking_id=40fb42c6-144f-41e0-9885-399d40c79ce4&wid=MLB5214509540&sid=search) <br>
+[Impressora multifuncional Epson Ecotank L6270](https://www.mercadolivre.com.br/impressora-multifuncional-epson-ecotank-l6270-adf-duplex-wifi/p/MLB21344523#polycard_client=search-desktop&search_layout=grid&position=1&type=product&tracking_id=40fb42c6-144f-41e0-9885-399d40c79ce4&wid=MLB5214509540&sid=search) - [[compra]] <br>
+[EPSON L6270 com preparação da ProLink](https://www.youtube.com/watch?v=_TNQ1hZCwns) <br>
 
 **Impressora Multifuncional Colorida Ecotank Epson L6490 Wi-fi Preto**
 
