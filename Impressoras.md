@@ -59,7 +59,7 @@
 
 **Impressora de corte Bannercut Campro Craft**
 
-[Bannercut Campro Craft](https://bannercut.com.br/plotter-de-recorte-bannercut-campro-craft/) - [[Para começar]]
+[Bannercut Campro Craft](https://bannercut.com.br/plotter-de-recorte-bannercut-campro-craft/) - [[Para começar]] <br>
 [Detalhes Bannercut Campro Craft](https://bannercut.com.br/plotter-de-recorte-bannercut-campro-craft/) <br>
 [Exemplo de uso](https://www.youtube.com/shorts/lx04AgeV9jk) <br>
 
@@ -71,6 +71,7 @@
 [Plotter de recorte bannercut campro a3 Pro](https://bannerjet.com.br/plotter-de-recorte-bannercut-campro-a3-pro/) - [[Profissional]] <br>
 [Como fazer corte e vinco na Campro A3 PRO](https://www.youtube.com/watch?v=J0_-Dwp8szk) <br>
 [Bannercut Campro A3 - Em 24x no Boleto - 2024](https://www.youtube.com/watch?v=y8y6wGmMkTs) <br>
+[Vários tutoriais](https://www.youtube.com/watch?v=K2DFJt49guo&list=PL2LNzH12BEKQvdNQfS-ECOjThhbEXN07d) - [[BASE]] <br>
 
 **Fornecedores**
 
