@@ -57,6 +57,21 @@
 [Comprei uma Epson T3170 - Plotter A1 - Teste e Review Completo](https://www.youtube.com/watch?v=m3REsLKiuM8) <br>
 [Manual Instalação Bulk Ink Caixa na Impressora Plotter Epson T3170 Desbloqueada ChipLess](https://www.youtube.com/watch?v=Yt9PaxvVNic) <br>
 
+**Impressora de corte Bannercut Campro Craft**
+
+[Bannercut Campro Craft](https://bannercut.com.br/plotter-de-recorte-bannercut-campro-craft/) - [[Para começar]]
+[Detalhes Bannercut Campro Craft](https://bannercut.com.br/plotter-de-recorte-bannercut-campro-craft/) <br>
+[Exemplo de uso](https://www.youtube.com/shorts/lx04AgeV9jk) <br>
+
+
+**Impressora Plotter de recorte bannercut campro A3 Pro**
+
+[Bannerjet](https://bannerjet.com.br/) - Venda de máquina de corte <br>
+
+[Plotter de recorte bannercut campro a3 Pro](https://bannerjet.com.br/plotter-de-recorte-bannercut-campro-a3-pro/) - [[Profissional]] <br>
+[Como fazer corte e vinco na Campro A3 PRO](https://www.youtube.com/watch?v=J0_-Dwp8szk) <br>
+[Bannercut Campro A3 - Em 24x no Boleto - 2024](https://www.youtube.com/watch?v=y8y6wGmMkTs) <br>
+
 **Fornecedores**
 
 [MN Laser](https://www.instagram.com/mn_laser/?g=5) <br>
