@@ -18,14 +18,20 @@
 **Impressora multifuncional Epson Ecotank L6270** 
 
 **Obs.** quando comprar precisa preparar na Prolink <br>
+**Obs.** Configurar para usar tinta pigmentada <br>
 
-[L6270 ou L6490 | QUAL A MELHOR ESCOLHA](https://www.youtube.com/watch?v=85Ud27keLMQ) <br>
 [Impressora multifuncional Epson Ecotank L6270](https://www.mercadolivre.com.br/impressora-multifuncional-epson-ecotank-l6270-adf-duplex-wifi/p/MLB21344523#polycard_client=search-desktop&search_layout=grid&position=1&type=product&tracking_id=40fb42c6-144f-41e0-9885-399d40c79ce4&wid=MLB5214509540&sid=search) - [[compra]] <br>
 
-[Epson L6270 é boa Vale a pena Review completo com prós e contras](https://www.youtube.com/watch?v=P1pKdK4W_kM) <br>
+[L6270 ou L6490 | QUAL A MELHOR ESCOLHA](https://www.youtube.com/watch?v=85Ud27keLMQ) <br>
 [EPSON L6270 com preparação da ProLink](https://www.youtube.com/watch?v=_TNQ1hZCwns) - [[BABSE]] <br>
+[Epson L6270 é boa Vale a pena Review completo com prós e contras](https://www.youtube.com/watch?v=P1pKdK4W_kM) <br>
+[Epson L6270 apresentação, Unboxing e Review, Ecotank - Tanque de Tinta impressora](https://www.youtube.com/watch?v=DCs5C7nWggI) <br>
+[Unboxing e Primeiras Impressões da L6270](https://www.youtube.com/watch?v=wn-t8u7DtFM) <br>
+[Unboxing Impressora Epson L6270](https://www.youtube.com/watch?v=TXFu04ZWNHg) <br>
 
-[Curso rápido](https://www.youtube.com/watch?v=gqe-BC2Bwl4) <br>
+[Curso rápido EPSON L6270](https://www.youtube.com/watch?v=gqe-BC2Bwl4) - [[BABSE]] <br
+[RESPONDENDO PERGUNTAS SOBRE O ADF DA IMPRESSOSA EPSON L6270](https://www.youtube.com/watch?v=KQOjShFgOSY) <br>
+[COMO UTILIZAR O ADF DA EPSON L6270 - EM DETALHES | NOVO NEGÓCIO](https://www.youtube.com/watch?v=oxtnTxqeQ28) <br>
 
 **Impressora Multifuncional Colorida Ecotank Epson L6490 Wi-fi Preto**
 
