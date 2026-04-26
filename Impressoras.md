@@ -57,7 +57,9 @@
 [Comprei uma Epson T3170 - Plotter A1 - Teste e Review Completo](https://www.youtube.com/watch?v=m3REsLKiuM8) <br>
 [Manual Instalação Bulk Ink Caixa na Impressora Plotter Epson T3170 Desbloqueada ChipLess](https://www.youtube.com/watch?v=Yt9PaxvVNic) <br>
 
-**Impressora de corte Bannercut Campro Craft* 39cm*
+**Impressora de corte Bannercut Campro Craft* 60cm*
+
+Obs: compre o  tamanho 60cm
 
 [Bannerjet](https://loja.bannerjet.com.br/artesanato-papelaria-personalizada/5-plotter-de-recorte-bannercut-campro-craft-39cm.html) <br>
 [Bannercut](https://bannercut.com.br/plotter-de-recorte-bannercut-campro-craft/) - Venda de máquina de corte <br> 
@@ -67,6 +69,9 @@
 [Exemplo de uso](https://www.youtube.com/shorts/lx04AgeV9jk) <br>
 [Overview Bannercut CamPro Craft 39cm](https://www.youtube.com/watch?v=BN2Ty-GI0Ss) <br>
 [Mostrei um Pouco da Bannercut - Produção da Semana e Inventando Moda](https://www.youtube.com/watch?v=eqB92wsuV8k) <br>
+
+[BANNERCUT CHEGOU E AGORA? PRIMEIROS PASSOS - BANNERCUT LIGHT 60CM](https://www.youtube.com/watch?v=8091iBhLNhw) <br>
+[]() <br>
 []() <br>
 []() <br>
 []() <br>
