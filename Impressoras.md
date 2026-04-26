@@ -29,7 +29,7 @@
 [Unboxing e Primeiras Impressões da L6270](https://www.youtube.com/watch?v=wn-t8u7DtFM) <br>
 [Unboxing Impressora Epson L6270](https://www.youtube.com/watch?v=TXFu04ZWNHg) <br>
 
-[Curso rápido EPSON L6270](https://www.youtube.com/watch?v=gqe-BC2Bwl4) - [[BABSE]] <br
+[Curso rápido EPSON L6270](https://www.youtube.com/watch?v=gqe-BC2Bwl4) - [[BABSE]] <br>
 [RESPONDENDO PERGUNTAS SOBRE O ADF DA IMPRESSOSA EPSON L6270](https://www.youtube.com/watch?v=KQOjShFgOSY) <br>
 [COMO UTILIZAR O ADF DA EPSON L6270 - EM DETALHES | NOVO NEGÓCIO](https://www.youtube.com/watch?v=oxtnTxqeQ28) <br>
 
