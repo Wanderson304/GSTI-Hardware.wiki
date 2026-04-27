@@ -123,6 +123,8 @@ Obs: compre o  tamanho 60cm
 [Finalmente! Comprei minha máquina de corte e vinco (VÁRIAS SACOLAS PARA PRODUZIR)](https://www.youtube.com/watch?v=DhtltLW7zhI) <br>
 [REGULAGEM PERFEITA PARA A CORTE E VINCO](https://www.youtube.com/watch?v=US_7xRaPPHQ) <br>
 [Como fazer sacola de papel na máquina de corte e vinco com meia faca](https://www.youtube.com/watch?v=JcMZJu5QJ4Y) <br>
+[Fazendo Cartão de visita, com máquina de corte e vinco Artmaq, faca Destak, Workforce 5710](https://www.youtube.com/watch?v=eXP_CGQuD_8) <br>
+[Sacola de Papel, Impresso na Workforce EC 7000, com corte e vinco](https://www.youtube.com/watch?v=XxrwyqzTECE) <br>
 
 **Fornecedores**
 
