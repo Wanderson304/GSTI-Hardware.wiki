@@ -70,14 +70,20 @@
 [Comprei uma Epson T3170 - Plotter A1 - Teste e Review Completo](https://www.youtube.com/watch?v=m3REsLKiuM8) <br>
 [Manual Instalação Bulk Ink Caixa na Impressora Plotter Epson T3170 Desbloqueada ChipLess](https://www.youtube.com/watch?v=Yt9PaxvVNic) <br>
 
-**Impressora de corte Bannercut Campro Craft* 60cm*
+**Máquina de Corte e Vinco de Papéis Silhouette Cameo 5 cor Branco**
+
+[Máquina de Corte e Vinco de Papéis Silhouette Cameo 5 cor Branco](https://www.mercadolivre.com.br/maquina-de-corte-e-vinco-de-papeis-silhouette-cameo-5-cor-branco/p/MLB44317816?pdp_filters=item_id%3AMLB5247306334&from=gshop&matt_tool=40300352&matt_word=&matt_source=google&matt_campaign_id=22090354013&matt_ad_group_id=193694086727&matt_match_type=&matt_network=g&matt_device=c&matt_creative=787871502227&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=735128761&matt_product_id=MLB44317816-product&matt_product_partition_id=2453250434816&matt_target_id=aud-1966009190540:pla-2453250434816&cq_src=google_ads&cq_cmp=22090354013&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22090354013&gbraid=0AAAAAD93qcDZziIFrYL_I-NkL_CHGHMLH&gclid=Cj0KCQjwkrzPBhCqARIsAJN460krlSufdQR-0kj2_eH86Q40qZtfF5XkyMxpsupHx24ReI2Z2DE65n8aAmHCEALw_wcB) - [[Para começar 01]] <br>
+
+[]() <br>
+
+**Máquinade corte Bannercut Campro Craft* 60cm*
 
 Obs: compre o  tamanho 60cm
 
 [Bannerjet](https://loja.bannerjet.com.br/artesanato-papelaria-personalizada/5-plotter-de-recorte-bannercut-campro-craft-39cm.html) - Compra no Boleto <br>
 [Bannercut](https://bannercut.com.br/plotter-de-recorte-bannercut-campro-craft/) - Compra <br> 
 
-[Bannercut Campro Craft](https://bannercut.com.br/plotter-de-recorte-bannercut-campro-craft/) - [[Para começar]] <br>
+[Bannercut Campro Craft](https://bannercut.com.br/plotter-de-recorte-bannercut-campro-craft/) - [[Para começar 2]] <br>
 [Detalhes Bannercut Campro Craft](https://bannercut.com.br/plotter-de-recorte-bannercut-campro-craft/) <br>
 [Exemplo de uso](https://www.youtube.com/shorts/lx04AgeV9jk) <br>
 [Overview Bannercut CamPro Craft 39cm](https://www.youtube.com/watch?v=BN2Ty-GI0Ss) <br>
@@ -104,6 +110,19 @@ Obs: compre o  tamanho 60cm
 [Como fazer corte e vinco na Campro A3 PRO](https://www.youtube.com/watch?v=J0_-Dwp8szk) <br>
 [Bannercut Campro A3 - Em 24x no Boleto - 2024](https://www.youtube.com/watch?v=y8y6wGmMkTs) <br>
 [Vários tutoriais](https://www.youtube.com/watch?v=K2DFJt49guo&list=PL2LNzH12BEKQvdNQfS-ECOjThhbEXN07d) - [[BASE]] <br>
+
+**Máquina de Corte e Vinco Manual**
+
+[Máquina Manual De Corte E Vinco 40cm](https://www.mercadolivre.com.br/maquina-manual-de-corte-e-vinco-40cm/up/MLBU1412505572?pdp_filters=item_id:MLB1882684045#is_advertising=true&searchVariation=MLBU1412505572&backend_model=search-backend&be_origin=backend&position=1&search_layout=grid&type=pad&tracking_id=e88db05c-5edb-44b0-9521-d9db80c8fcb1&ad_domain=VQCATCORE_LST&ad_position=1&ad_click_id=NWQ0YjIwNDctZWFiYy00MGNiLWEzYTktZDdmZDRmYzNkOTAz) - [[Compra]] <br>
+[https://www.g2artes.com.br/](https://www.g2artes.com.br/) - [[compra de facas para máquina]] <br>
+
+[Tudo Sobre a Corte e Vinco da Artmaq](https://www.youtube.com/watch?v=Phbpx-Ufk70) <br>
+[Como Cortar Na Máquina de Corte e Vinco Manual | Facas de Corte | Artmaq](https://www.youtube.com/watch?v=2jXX8VoB2CI) <br>
+[Novas Facas de Corte e Vinco - Ampliando meu catálogo de serviços - Gráfica Rápida](https://www.youtube.com/watch?v=ar69cahUbTQ) <br>
+[20 caixinhas em 10 minutos com a Corte e Vinco](https://www.youtube.com/watch?v=zdDGScEksKA) <br>
+[Finalmente! Comprei minha máquina de corte e vinco (VÁRIAS SACOLAS PARA PRODUZIR)](https://www.youtube.com/watch?v=DhtltLW7zhI) <br>
+[REGULAGEM PERFEITA PARA A CORTE E VINCO](https://www.youtube.com/watch?v=US_7xRaPPHQ) <br>
+[Como fazer sacola de papel na máquina de corte e vinco com meia faca](https://www.youtube.com/watch?v=JcMZJu5QJ4Y) <br>
 
 **Fornecedores**
 
