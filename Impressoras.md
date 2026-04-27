@@ -72,9 +72,13 @@
 
 **Máquina de Corte e Vinco de Papéis Silhouette Cameo 5 cor Branco**
 
-[Máquina de Corte e Vinco de Papéis Silhouette Cameo 5 cor Branco](https://www.mercadolivre.com.br/maquina-de-corte-e-vinco-de-papeis-silhouette-cameo-5-cor-branco/p/MLB44317816?pdp_filters=item_id%3AMLB5247306334&from=gshop&matt_tool=40300352&matt_word=&matt_source=google&matt_campaign_id=22090354013&matt_ad_group_id=193694086727&matt_match_type=&matt_network=g&matt_device=c&matt_creative=787871502227&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=735128761&matt_product_id=MLB44317816-product&matt_product_partition_id=2453250434816&matt_target_id=aud-1966009190540:pla-2453250434816&cq_src=google_ads&cq_cmp=22090354013&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22090354013&gbraid=0AAAAAD93qcDZziIFrYL_I-NkL_CHGHMLH&gclid=Cj0KCQjwkrzPBhCqARIsAJN460krlSufdQR-0kj2_eH86Q40qZtfF5XkyMxpsupHx24ReI2Z2DE65n8aAmHCEALw_wcB) - [[Para começar 01]] <br>
+[Máquina de Corte e Vinco de Papéis Silhouette Cameo 5 cor Branco](https://www.mercadolivre.com.br/maquina-de-corte-e-vinco-de-papeis-silhouette-cameo-5-cor-branco/p/MLB44317816?pdp_filters=item_id%3AMLB5247306334&from=gshop&matt_tool=40300352&matt_word=&matt_source=google&matt_campaign_id=22090354013&matt_ad_group_id=193694086727&matt_match_type=&matt_network=g&matt_device=c&matt_creative=787871502227&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=735128761&matt_product_id=MLB44317816-product&matt_product_partition_id=2453250434816&matt_target_id=aud-1966009190540:pla-2453250434816&cq_src=google_ads&cq_cmp=22090354013&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22090354013&gbraid=0AAAAAD93qcDZziIFrYL_I-NkL_CHGHMLH&gclid=Cj0KCQjwkrzPBhCqARIsAJN460krlSufdQR-0kj2_eH86Q40qZtfF5XkyMxpsupHx24ReI2Z2DE65n8aAmHCEALw_wcB) - [[Para começar 1]] <br>
 
-[]() <br>
+[A NOVA Silhouette Cameo 5 + Base Eletrostática | Primeiras Impressões (Unboxing) 2024](https://www.youtube.com/watch?v=AHC3j-P3QJU) <br>
+[Minha Silhouette Cameo 5 chegou, e agora? | Thiara Ney](https://www.youtube.com/watch?v=asHb9y7VtJo) <br>
+[Silhouette Cameo 5: 5 dicas ESSENCIAIS pra iniciantes!](https://www.youtube.com/watch?v=wLvjpIygJVo) <br>
+[Minha Silhouette Cameo 5 Alpha chegou, e agora?](https://www.youtube.com/watch?v=VJINMS_edeQ) <br>
+[Silhouette Cameo 5 vale a pena o investimento? Análise completa 2026](https://www.youtube.com/watch?v=_AxiexJigqE&t=961s) <br>
 
 **Máquinade corte Bannercut Campro Craft* 60cm*
 
