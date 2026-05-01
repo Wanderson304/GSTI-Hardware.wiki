@@ -11,6 +11,8 @@
 
 **Impressora multifuncional cor Epson EcoTank L3250**
 
+Obs: Comprar 1 unidades <br>
+
 [Impressora multifuncional cor Epson EcoTank L3250](https://www.mercadolivre.com.br/impressora-multifuncional-cor-epson-ecotank-l3250/p/MLB34229008#polycard_client=recommendations_home_pom-promotions&reco_backend=first_search_promotions_or_top_sales&reco_model=best-seller-sorted-by-score&reco_client=home_pom-promotions&reco_item_pos=0&reco_backend_type=function&reco_id=68507418-fb2a-46d0-8679-a1837c80e93e&wid=MLB4133701599&sid=recos) <br>
 [Como IMPRIMIR no PAPEL FOTOGRÁFICO na impressora Epson L3250 L4260 e similares](https://www.youtube.com/watch?v=Bx-NEU5PZJ4) <br>
 [Quando abastecer a impressora EPSON L3250](https://www.youtube.com/shorts/4qw2FYIVi78) <br>
@@ -44,9 +46,10 @@
 [Impressora CANON G3110](https://produto.mercadolivre.com.br/MLB-5216210666-impressora-multifuncional-colorida-canon-pixmag3110-127220v-_JM?variation=182498039392#source=shopping_cart) <br>
 [Configurando impressora Série G3010 / G3110 / G3111 - Windows](https://www.youtube.com/watch?v=s3dxGU2JgBE) <br>
 
-**Impressora BROTHER DCP-T530DW** - [[Opção de compra]] 
+**Impressora BROTHER DCP-T530DW** - [[Opção de compra]] <br>
 
-Obs: Comprar 2 unidades.
+Obs: Comprar 1 unidades <br>
+Obs: Imprime sem Borda, frente e verso automático<br>
 
 [Testei a NOVA Brother DCP T530DW 😍 Multifuncional com Duplex Automático e Impressão SEM BORDA!](https://www.youtube.com/watch?v=1sit9SCBg_I) <br>
 [EPSON L4260 vs BROTHER DCP-T530DW: Por que Troquei de Impressora?](https://www.youtube.com/watch?v=ZMP1tjDZBU0&t=373s) <br>
