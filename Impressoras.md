@@ -46,6 +46,7 @@
 
 **Impressora BROTHER DCP-T530DW** - [[Opção de compra]] 
 
+[Testei a NOVA Brother DCP T530DW 😍 Multifuncional com Duplex Automático e Impressão SEM BORDA!](https://www.youtube.com/watch?v=1sit9SCBg_I) <br>
 [EPSON L4260 vs BROTHER DCP-T530DW: Por que Troquei de Impressora?](https://www.youtube.com/watch?v=ZMP1tjDZBU0&t=373s) <br>
 [Impressora Multifuncional Brother Dcpt530dw Tank Wifi](https://www.mercadolivre.com.br/impressora-multifuncional-brother-dcpt530dw-tank-wifi-usb/up/MLBU3705582112) - [[Compra]] <br>
 
