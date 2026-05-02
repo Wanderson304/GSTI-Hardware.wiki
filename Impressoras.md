@@ -136,6 +136,20 @@ Obs: compre o  tamanho 60cm
 [Fazendo Cartão de visita, com máquina de corte e vinco Artmaq, faca Destak, Workforce 5710](https://www.youtube.com/watch?v=eXP_CGQuD_8) <br>
 [Sacola de Papel, Impresso na Workforce EC 7000, com corte e vinco](https://www.youtube.com/watch?v=XxrwyqzTECE) <br>
 
+**Mine impressora de etiquetas NIIMBOT B1 - Para adesivos** <br>
+
+Obs: revender NIIMBOT B1 e suprimentos
+
+[Comparativo NIIMBOT B1 VS NIIMBOT B21 │UNBOXING │ bônus Niimbot D110](https://www.youtube.com/watch?v=Z7ervB6KnMw) - [[Comprar]] <br>
+[MINI IMPRESSORA TERMICA Niimbot B1 PORTÁTIL VALE A PENA?](https://www.youtube.com/watch?v=zKreeE_crhA) <br>
+[Etiquetadora térmica Niimbot B1 - Etiquetas personalizadas com muita facilidade - Review e Unboxing](https://www.youtube.com/watch?v=nLP2_kxZbF0) <br>
+[Review impressora portátil Niimbot B21 - Como fazer rótulos de velas aromáticas com a Niimbot B21](https://www.youtube.com/watch?v=UXLwFz6L_OM) <br>
+
+[Niimbot B1 imprimindo etiquetas personalizadas passo a passo unboxing](https://www.youtube.com/watch?v=e8DvYpAXPXo) <br>
+[NIIMBOT M2 Thermal Transfer Label Maker](https://www.youtube.com/shorts/-GvNR2E9Lts) <br>
+[Niimbot B1 B21 mini impressora etiqueta](https://www.youtube.com/shorts/648kkLgIfWs) <br>
+[NIIMBOT B1 Pro 🖨 Home Label Essential](https://www.youtube.com/watch?v=2Ux2ku1T41A) <br>
+
 **Fornecedores**
 
 [MN Laser](https://www.instagram.com/mn_laser/?g=5) <br>
