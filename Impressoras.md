@@ -152,7 +152,7 @@ Obs: revender NIIMBOT B1/B2 e suprimentos
 
 [Opção de compra](https://shopee.com.br/product/442668510/17670351009?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMRoz0ZUjQw0QlRa--FjB0AKnHQPF7xv4DyGj9-GQwqn4zSdB6gztmw7ebmtsZs9FPJxlVqctc57WUE3IRqmNpcGhlcnRleHTEcgAAAAxetFsrBwn58oMKMlca7RWhWc1Nw7KwlVRjY6RMRguEWNyIEUPqxNBMd09_in6ozMeOMdcILbT_LPmbO7jUDmTP-4aXqJPbFIov4PrjEuZRfwLzJmsRznzRgCDqNlr-s3AHHW2afV7ANQE8X7--Tg) <br>
 
-**Mine impressora Termica Etiquetas Adesivas Branco Portatil USB - Para adesivos** <br>
+**Impressora Termica CC431 Portatil USB - Para adesivos** <br>
 
 Obs: Para uso próprio de etiquetas <br>
 
