@@ -138,7 +138,7 @@ Obs: compre o  tamanho 60cm
 
 **Mine impressora de etiquetas NIIMBOT B1 - Para adesivos** <br>
 
-Obs: revender NIIMBOT B1 e suprimentos
+Obs: revender NIIMBOT B1/B2 e suprimentos
 
 [Comparativo NIIMBOT B1 VS NIIMBOT B21 │UNBOXING │ bônus Niimbot D110](https://www.youtube.com/watch?v=Z7ervB6KnMw) - [[Comprar]] <br>
 [MINI IMPRESSORA TERMICA Niimbot B1 PORTÁTIL VALE A PENA?](https://www.youtube.com/watch?v=zKreeE_crhA) <br>
@@ -149,6 +149,18 @@ Obs: revender NIIMBOT B1 e suprimentos
 [NIIMBOT M2 Thermal Transfer Label Maker](https://www.youtube.com/shorts/-GvNR2E9Lts) <br>
 [Niimbot B1 B21 mini impressora etiqueta](https://www.youtube.com/shorts/648kkLgIfWs) <br>
 [NIIMBOT B1 Pro 🖨 Home Label Essential](https://www.youtube.com/watch?v=2Ux2ku1T41A) <br>
+
+[Opção de compra](https://shopee.com.br/product/442668510/17670351009?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMRoz0ZUjQw0QlRa--FjB0AKnHQPF7xv4DyGj9-GQwqn4zSdB6gztmw7ebmtsZs9FPJxlVqctc57WUE3IRqmNpcGhlcnRleHTEcgAAAAxetFsrBwn58oMKMlca7RWhWc1Nw7KwlVRjY6RMRguEWNyIEUPqxNBMd09_in6ozMeOMdcILbT_LPmbO7jUDmTP-4aXqJPbFIov4PrjEuZRfwLzJmsRznzRgCDqNlr-s3AHHW2afV7ANQE8X7--Tg) <br>
+
+**Mine impressora Termica Etiquetas Adesivas Branco Portatil USB - Para adesivos** <br>
+
+Obs: Para uso próprio de etiquetas <br>
+
+[Impressora de termica etiquetas](https://www.youtube.com/shorts/W6BO8072EHg) <br>
+[Como Imprimir Etiquetas no Celular Utilizando Impressora Térmica de Etiquetas](https://www.youtube.com/watch?v=g-FV5QcgtDA) <br>
+[IMPRESSORA TERMICA BLUETOOTH CC431 ETIQUETA PARA JOIAS / ETIQUETA PARA GÔNDOLA / ETIQUETA 3 COLUNAS](https://www.youtube.com/watch?v=AOu70Z3KnLI) <br>
+
+[Opção de compra](https://www.mercadolivre.com.br/impressora-portatil-bluetooth-para-decalque-adesivo-etiqueta/up/MLBU3886027674#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=10&type=product&tracking_id=c11de934-8ed5-43dd-98ab-2b9450e0da38&wid=MLB6559524270&sid=search) <br>
 
 **Fornecedores**
 
