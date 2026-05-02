@@ -159,6 +159,12 @@ Obs: Para uso próprio de etiquetas <br>
 [Impressora de termica etiquetas](https://www.youtube.com/shorts/W6BO8072EHg) <br>
 [Como Imprimir Etiquetas no Celular Utilizando Impressora Térmica de Etiquetas](https://www.youtube.com/watch?v=g-FV5QcgtDA) <br>
 [IMPRESSORA TERMICA BLUETOOTH CC431 ETIQUETA PARA JOIAS / ETIQUETA PARA GÔNDOLA / ETIQUETA 3 COLUNAS](https://www.youtube.com/watch?v=AOu70Z3KnLI) <br>
+[Comprei a Impressora térmica. O que achei ?](https://www.youtube.com/shorts/w1jfWZxyL1Y) <br>
+[Etiqueta adesiva redonda rótulo adesivo](https://www.youtube.com/shorts/Z1tjhsQzCNY) - [[BASE]] <br>
+[INSTALAÇÃO CC431 NO COMPUTADOR │Etiqueta Shopee │ Etiqueta Mercado Livre │ C420│ CC430│CC421](https://www.youtube.com/watch?v=ojcHrRv_R-c) <br>
+[COMO IMPRIMIR ETIQUETA PARA GONDOLA DO COMPUTADOR │IMPRESSORA CC431 │ETIQUETA PREÇO CODIGO DE BARRAS](https://www.youtube.com/watch?v=zg3y5waJHbc) <br>
+[Imprimir vários modelos de etiquetas na CC431 Portatil USB](https://www.youtube.com/shorts/rrKtvxd6r2M) <br>
+
 
 [Opção de compra](https://www.mercadolivre.com.br/impressora-portatil-bluetooth-para-decalque-adesivo-etiqueta/up/MLBU3886027674#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=10&type=product&tracking_id=c11de934-8ed5-43dd-98ab-2b9450e0da38&wid=MLB6559524270&sid=search) <br>
 
