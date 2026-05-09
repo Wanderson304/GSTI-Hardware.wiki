@@ -57,7 +57,9 @@ Obs: Imprime sem Borda, frente e verso automático<br>
 
 **Obs.** [[se a demanda aumentar compre 1 ou duas impressoras multifuncional Epson Ecotank L6270]] <br>
 
-**Impressora Epson Workforce Pro Wf-c5810** - [[Uso Profissional]] <br>
+**Impressora Epson Workforce Pro Wf-c5810 ou Wf-c5890** - [[Uso Profissional]] <br>
+
+**Obs.** [[se comprar precisa instalar o Bulk]] <br>
 
 [30 dias com a WF C5810 Desbloqueada - 12mil impressões depois - Gráfica Rapida - Analise e Teste](https://www.youtube.com/watch?v=8PG-sOtA7fU) <br>
 [Unboxing e Inicialização da Impressora Epson WF-C5810](https://www.youtube.com/watch?v=kj9IaiEFVww) <br>
