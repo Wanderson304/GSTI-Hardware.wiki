@@ -65,8 +65,10 @@ Obs: Imprime sem Borda, frente e verso automático<br>
 [Unboxing e Inicialização da Impressora Epson WF-C5810](https://www.youtube.com/watch?v=kj9IaiEFVww) <br>
 [Instalação Cartucho/Cartuchão Recarregável na Impressora Epson WF-C5810](https://www.youtube.com/watch?v=2nQZnMnAUBw) <br>
 
+[Tutorial Tinta e Cartuchos Bulk Ink Para Epson WF-C5810 WF-C5890 WF-C5390](https://www.youtube.com/watch?v=U_UfYX4Q_6k) - [[BASE]] <br>
 [Desbloqueio e instalação e Bulk](https://mxaprint.com.br/) - [[Empresa]] <br>
 [Impressora Epson Workforce Pro Wf-c5810](https://www.mercadolivre.com.br/impressora-epson-workforce-pro-wfc5810/up/MLBU3744652122) - [[Opção de compra]] <br>
+
 
 **Impressora de grande formato Epson SureColor T3170 SCT3170SR cor jato de tinta** - [[Impressão grande]] <br>
 
