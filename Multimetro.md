@@ -1,6 +1,6 @@
 **Multimetro**
 
-[MEDIDAS DE TENSÃO COM MULTÍMETRO ANALÓGICO](https://www.youtube.com/watch?v=uRk994BO5XU&list=PLsq1_XLYWVXlY5dC6pTErodHCY2r2EbRL&index=8) <br>
+[MEDIDAS DE TENSÃO COM MULTÍMETRO ANALÓGICO](https://www.youtube.com/watch?v=uRk994BO5XU&list=PLsq1_XLYWVXlY5dC6pTErodHCY2r2EbRL&index=8) - [[BASE]] <br>
 [Aprenda como usar o Multímetro Digital na Prática](https://www.youtube.com/watch?v=u4W93w8FxJQ) - OK<br>
 [Curso de Eletrônica como funciona o Multímetro](https://www.youtube.com/watch?v=ZkWeHKM-dFg&t=7s) <br>
 [APRENDA a Usar o MULTIMETRO - Passo a passo](https://www.youtube.com/watch?v=xUYan9Nzj6E) <br>
