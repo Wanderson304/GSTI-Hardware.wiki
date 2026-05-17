@@ -39,6 +39,10 @@
 
 Siga para [Formação](https://github.com/Wanderson304/GSTI-Hardware/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 
+**Super I.O**
+
+[Super IO, suas funções e importância na placa do notebook](https://www.youtube.com/watch?v=7wDj2lCXDPc) <br>
+
 **Outros**
 
 [PWM PRIMÁRIO FRITANDO. MAS DEFEITO É OUTRO. PLACA MÃE 5J8Y4 NOTEBOOK DELL 3421](https://www.youtube.com/watch?v=ygjnjfqEALI) <br>
