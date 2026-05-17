@@ -67,4 +67,6 @@ _**Carcaça**_
 
 _**Outros**_
 
+[A maneira mais rápida de trocar uma super I.O](https://www.youtube.com/watch?v=3NRI_x78Ld4) <br>
+
 
