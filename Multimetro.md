@@ -3,6 +3,8 @@
 [Como usar o Multimetro](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/f4a71f62-22fd-4b81-a2dc-3f4c39f287c5/4d099f3b-8020-4aa0-af9e-07e3ae85d010?club=3e468f81-1845-4331-b989-cc02170c4094) - [[BASE]] <br>
 [MEDIDAS DE TENSÃO COM MULTÍMETRO ANALÓGICO](https://www.youtube.com/watch?v=uRk994BO5XU&list=PLsq1_XLYWVXlY5dC6pTErodHCY2r2EbRL&index=8) - [[BASE]] <br>
 [Aprenda como usar o Multímetro Digital na Prática](https://www.youtube.com/watch?v=u4W93w8FxJQ) - OK<br>
+[Como usar todos recursos do Multimetro | O guia Completo | INETEC](https://www.youtube.com/watch?v=DYSedGRv8IA) <br>
+
 [Curso de Eletrônica como funciona o Multímetro](https://www.youtube.com/watch?v=ZkWeHKM-dFg&t=7s) <br>
 [APRENDA a Usar o MULTIMETRO - Passo a passo](https://www.youtube.com/watch?v=xUYan9Nzj6E) <br>
 [Uso do multímetro para medições em uma placa-mãe - 1](https://www.youtube.com/watch?v=AWuTepR4l08) <br/>
