@@ -21,6 +21,7 @@ Associado a [Windows 10](https://github.com/Wanderson304/Windows-10/wiki/1.0-For
 
 [Academia do Hardwar](https://www.academiadohardware.com/?fbclid=IwAR3ZEx49ENLS92qCWTpbp7dix_CMoeYrG59ihV6YgHk-BdTjyaqPFy8rsrA) <br>
 [Curso Viver de Assistência Técnica](https://hotmart.com/pt-br/marketplace/produtos/curso-viver-de-assistencia-tecnica/C83124773X) <br>
+[Método Rei do Notebook](https://hotmart.com/pt-br/marketplace/produtos/metodo-rei-do-notebook/D93024869W) <br>
 
 **Dicas rápidas**
 
