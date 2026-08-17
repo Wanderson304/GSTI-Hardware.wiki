@@ -12,16 +12,7 @@ Associado a [Windows 10](https://github.com/Wanderson304/Windows-10/wiki/1.0-For
 [Consertos de Placa Mãe de Desktop](https://www.youtube.com/playlist?list=PLk4Gdjqho3oVf69ktowxDZZjqKHtVV0Wk) <br>
 [Manutenção de NoteBook I](https://www.youtube.com/watch?v=2VOWa0rS8FI&list=PLN29t0aXLwSpCZ_jdyp4Vu0wq8GoojBzL&index=1) <br>
 [Reparo e Manutenção de Notebook](https://www.youtube.com/watch?v=2VOWa0rS8FI&list=PLN29t0aXLwSpCZ_jdyp4Vu0wq8GoojBzL) - [[BASE]] <br>
-
 [Formação Placa Mãe](https://github.com/Wanderson304/GSTI-Hardware/wiki/Placa-M%C3%A3e) <br>
-
-[Formação Fonte de bancada](https://github.com/Wanderson304/GSTI-Hardware/wiki/Fonte-de-Bancada) <br>
-[ANÁLISE DE CIRCUITO DE PLACA MÃE](https://www.youtube.com/watch?v=4OTydvG0BVo&list=PLk4Gdjqho3oWHpb2nie1ig6QDnO54QJo-) <br>
-[Formação Bios](https://github.com/Wanderson304/GSTI-Hardware/wiki/Gest%C3%A3o-de-Bios) <br>
-
-[Academia do Hardwar](https://www.academiadohardware.com/?fbclid=IwAR3ZEx49ENLS92qCWTpbp7dix_CMoeYrG59ihV6YgHk-BdTjyaqPFy8rsrA) <br>
-[Curso Viver de Assistência Técnica](https://hotmart.com/pt-br/marketplace/produtos/curso-viver-de-assistencia-tecnica/C83124773X) <br>
-[Método Rei do Notebook](https://hotmart.com/pt-br/marketplace/produtos/metodo-rei-do-notebook/D93024869W) <br>
 
 **Dicas rápidas**
 
