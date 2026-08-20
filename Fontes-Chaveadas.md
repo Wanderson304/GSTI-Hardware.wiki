@@ -1,5 +1,7 @@
 **Fontes Chaveadas**
 
+Associado a [SGI-CFTV/Gestão de energia](https://github.com/Wanderson304/SGI-CFTV/wiki/Gest%C3%A3o-de-Energia) <br>
+
 [Por que a fonte é "CHAVEADA"? O que quer dizer? Qual o significado desse nome?](https://www.youtube.com/watch?v=Gn6T4ch2oWo) <br>
 [DIFERENÇA ENTRE FONTE CHAVEADA E FONTE LINEAR, PASSO A PASSO, O QUE É UMA FONTE CHAVEADA?](https://www.youtube.com/watch?v=kK0DJNtjfc8) <br>
 [DIFERENÇA CRUCIAL ENTRE FONTE CHAVEADA E FONTE LINEAR](https://www.youtube.com/watch?v=diPdK9KXpvk) <br>
