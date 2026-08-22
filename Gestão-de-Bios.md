@@ -14,3 +14,4 @@ Siga para [Formação](https://github.com/Wanderson304/GSTI-Hardware/wiki/00-%E2
 [Gravação de bios e limpeza de ME](https://www.youtube.com/watch?v=QUBLxKIlf44) <br>
 [Notebook HP G42-220BR não liga? A Kingtech resolve](https://www.youtube.com/watch?v=0siQcPFR280) <br>
 [Região ME. O que é? Quando e como fazer a limpeza. Passo a passo](https://www.youtube.com/watch?v=GlMLpx5dex4) <br>
+[Gravar bios de equipamentos | com Gravador Ch341A](https://www.instagram.com/reel/DbGrqveT6QK/?utm_source=ig_web_copy_link&igsi=NTc4MTIwNjQ2YQ==) - [[BASE]] <br>
