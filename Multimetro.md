@@ -15,3 +15,5 @@ Associado a [Engenharia-Eletricidade/Multimetro](https://github.com/Wanderson304
 [Dominando o Multimetro](https://hotmart.com/pt-br/club/domine-o-multimetro/products/4470954?itm_medium=internal&itm_source=thankyoupage&itm_campaign=traffic_first-access_button_&access_source=thank_you_page) - [[Já está pago]] <br>
 
 Siga para [Formação Eletrônica](https://github.com/Wanderson304/GSTI-Hardware/wiki/Eletr%C3%B4nica) 
+
+<img width="637" height="379" alt="image" src="https://github.com/user-attachments/assets/16250ca4-a0c1-4d48-adad-f356127c2ed6" />
