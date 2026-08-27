@@ -24,6 +24,12 @@
 
 Siga para [Formação Fonte de Bancada](https://github.com/Wanderson304/GSTI-Hardware/wiki/Fonte-de-Bancada) 
 
+**Placas Eletrônicas**
+
+[Como consertar Placas Eletrônicas](https://www.youtube.com/playlist?list=PLR4sXzwJ-tCbQZu1AB1FwDUthaQsu3G3F) <br>
+[Aula 01 - Aprenda a Consertar Qualquer Placa Eletrônica](https://www.youtube.com/watch?v=2OECF0dX5ig&t=2446s) <br>
+[Aula 02 - Como Entender o Funcionamento das Placas?](https://www.youtube.com/watch?v=WzvJtpXU0ak&t=2120s) <br>
+
 **Outros**
 
 [Falstad](https://www.falstad.com/circuit/) - Simulador de circuito <br>
