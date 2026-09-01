@@ -35,6 +35,7 @@ Associado a [DVR-e-NVR/hardware](https://github.com/Wanderson304/SGI-CFTV/wiki/D
 [Aula 01 - Aprenda a Consertar Qualquer Placa Eletrônica](https://www.youtube.com/watch?v=2OECF0dX5ig&t=2446s) <br>
 [Aula 02 - Como Entender o Funcionamento das Placas?](https://www.youtube.com/watch?v=WzvJtpXU0ak&t=2120s) <br>
 [Curso de Manutenção, Conserto e Reparo de Placas Eletrônicas](https://www.udemy.com/course/curso-de-manutencao-e-reparo-de-placas-eletronicas-geral/?srsltid=AfmBOopUlfgYz3jg_rBCnsMrUSkuMm67yfE0QEnyz_hvBuLC5hbjQTBT) <br>
+[Como medir alguns componentes eletrônicos numa placa com o multímetro digital?](https://www.youtube.com/watch?v=SBo_9Vabz-M) - [[BASE]] <br>
 
 **Outros**
 
