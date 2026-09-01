@@ -28,6 +28,7 @@
 
 **Esquemas de Placa Mãe**
 
+[Curso Leitura e Interpretação de esquemas elétricos de placa mãe](https://www.youtube.com/playlist?list=PLN29t0aXLwSqO3n_RuuneiAjFOGvlHiFD) - [[BASE]] <br>
 [Baixar ESquemas de placa mãe](https://diskrekuperar.com.br/pages/downloads-gratis-secao-esquemas-eletricos?srsltid=AfmBOorGC2d-MHS_t_myL23pPCRWtyKtjuZzwxzJ_ceOj3_ypi-E5672) - [[TOP]] <br>
 [Baixar ESQUEMA DE PLACA Na Internet - SIGA ESTE PASSO a PASSO no Site ELEKTROTANYA! Eletronica Facil](https://www.youtube.com/watch?v=FD2Euxk7GV4) <br>
 [Esquema de Placa Eletronica - Como Baixar em 4 PASSOS? Eletronica Facil](https://www.youtube.com/watch?v=E-9trg92q2k) <br>
