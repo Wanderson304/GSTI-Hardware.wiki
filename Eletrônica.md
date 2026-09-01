@@ -24,7 +24,6 @@ Associado a [DVR-e-NVR/hardware](https://github.com/Wanderson304/SGI-CFTV/wiki/D
 [AULA 3 - ELETRÔNICA 4X: ANÁLISE AVANÇADA DE CIRCUITOS E COMPONENTES](https://www.youtube.com/watch?v=q_NS2BrbrXw) <br>
 [AULA 4 - ELETRÔNICA 4X: COMO FAZER REPAROS SEM ESQUEMA ELÉTRICO?](https://www.youtube.com/watch?v=dIuQqWOzZew) <br>
 [Curso de eletrônica - BASE DE CONHECIMENTO](https://www.youtube.com/watch?v=JTSAtOZfwWI&list=PLrgqBaEMJJEjMedEe3YDXSwBN6wdeequD) - [[BASE]] - Maratona<br>
-[]() <br>
 
 Siga para [Formação Fonte de Bancada](https://github.com/Wanderson304/GSTI-Hardware/wiki/Fonte-de-Bancada) 
 
@@ -35,6 +34,7 @@ Associado a [DVR-e-NVR/hardware](https://github.com/Wanderson304/SGI-CFTV/wiki/D
 [Como consertar Placas Eletrônicas](https://www.youtube.com/playlist?list=PLR4sXzwJ-tCbQZu1AB1FwDUthaQsu3G3F) <br>
 [Aula 01 - Aprenda a Consertar Qualquer Placa Eletrônica](https://www.youtube.com/watch?v=2OECF0dX5ig&t=2446s) <br>
 [Aula 02 - Como Entender o Funcionamento das Placas?](https://www.youtube.com/watch?v=WzvJtpXU0ak&t=2120s) <br>
+[Curso de Manutenção, Conserto e Reparo de Placas Eletrônicas](https://www.udemy.com/course/curso-de-manutencao-e-reparo-de-placas-eletronicas-geral/?srsltid=AfmBOopUlfgYz3jg_rBCnsMrUSkuMm67yfE0QEnyz_hvBuLC5hbjQTBT) <br>
 
 **Outros**
 
