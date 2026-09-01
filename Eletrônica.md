@@ -3,6 +3,7 @@
 Associado a [DVR-e-NVR/hardware](https://github.com/Wanderson304/SGI-CFTV/wiki/DVR-e-NVR-%E2%80%90-Hardware) <br>
 
 [Anotações](https://home.microsoftpersonalcontent.com/:fl:/g/contentstorage/CSP_e2bee53e-d518-4734-960d-7d2055c05810/IQKSnll7vARhRok1eRM20ek6AX5OnoyPpsvTHCNakl0Swd0?e=Xbbumm&nav=cz0lMkZjb250ZW50c3RvcmFnZSUyRkNTUF9lMmJlZTUzZS1kNTE4LTQ3MzQtOTYwZC03ZDIwNTVjMDU4MTAmZD1iJTIxUHVXLTRoalZORWVXRFgwZ1ZjQllFTzZmVEtrZXp6WkduMXJnYWpiUzdzbGhNMFNvTUdRQVNiVHoxNk5MTTVqTSZmPTAxRzdVQjVITVNUWk1YWFBBRU1GRElTTkxaQ00zTkQySjImYz0lMkYmYT1Mb29wQXBwJnA9JTQwZmx1aWR4JTJGbG9vcC1wYWdlLWNvbnRhaW5lciZ4PSU3QiUyMnclMjIlM0ElMjJUMFJUVUh4b2IyMWxMbTFwWTNKdmMyOW1kSEJsY25OdmJtRnNZMjl1ZEdWdWRDNWpiMjE4WWlGUWRWY3ROR2hxVms1RlpWZEVXREJuVm1OQ1dVVlBObVpVUzJ0bGVucGFSMjR4Y21kaGFtSlROM05zYUUwd1UyOU5SMUZCVTJKVWVqRTJUa3hOTldwTmZEQXhSemRWUWpWSVQwNVBNelZHVEZaYU5VeEtTREpLV1U4eVUwdE1OVUZhVEZjJTNEJTIyJTJDJTIyaSUyMiUzQSUyMjkxYjViZWEwLTVkNjktNGJiMC04ZWRjLTg5ZDc4ZjVlNDE5ZSUyMiU3RA%3D%3D) <br>
+[Guia de Componentes Eletrônicos | Proesi Componentes](https://www.proesi.com.br/blog/guia-visual-de-componentes-eletronicos-proes?srsltid=AfmBOorex_pWBAn3Ms-Qz2PxSImMrSD0up9lcTU5bf5CCfdNZHHMj4x2) <br>
 
 [Como Funcionam os 18 Componentes Eletrônicos Mais Importantes da Eletrônica | INETEC](https://www.youtube.com/watch?v=a-l4tGfis0Q) - OK <br>
 [Simbologia dos Componentes Eletrônicos](https://www.youtube.com/watch?v=0XmF7CTQJ6E) - [[BASE]] - OK <br>
