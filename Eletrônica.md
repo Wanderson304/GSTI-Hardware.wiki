@@ -41,7 +41,7 @@ Associado a [DVR-e-NVR/hardware](https://github.com/Wanderson304/SGI-CFTV/wiki/D
 
 **Outros**
 
-[Cursos TOP de eletronica](https://cursoseletronicafacil.com.br/?src=a11c65723aea484783cc3f3b5a49852a&utm_campaign=YOUTUBE&utm_medium=VIDEO&utm_term=1802026&utm_content=DOZEROAOREPARO_tQl0eyUzyFY) - [[BASE]] <br>
+[Cursos eletrônica Avançados](https://cursoseletronicafacil.com.br/?src=a11c65723aea484783cc3f3b5a49852a&utm_campaign=YOUTUBE&utm_medium=VIDEO&utm_term=1802026&utm_content=DOZEROAOREPARO_tQl0eyUzyFY) - [[BASE]] <br>
 [Falstad](https://www.falstad.com/circuit/) - Simulador de circuito <br>
 [Tudo o que você precisa saber sobre tensões secundárias em notebooks](https://www.youtube.com/watch?v=5BlkAcBQEbI) <br>
 [Desvendando o circuito LVDS: Dicas e truques para solucionar problemas](https://www.youtube.com/watch?v=c3LHTAYemQI) <br>
