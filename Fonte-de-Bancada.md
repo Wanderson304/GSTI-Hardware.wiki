@@ -1,5 +1,8 @@
 **Fonte de Bancada**
 
+Associado a [Engenharia Eletricidade](https://github.com/Wanderson304/Engenharia-Eletricidade/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-B%C3%A1sica) <br>
+Associado a [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Hardware/wiki/Fontes-Chaveadas) <br>
+
 [Como Usar Fonte Variável (PASSO A PASSO)!](https://www.youtube.com/watch?v=QXWWIR5sCEc) <br>
 [Curso Fonte de bancada](https://www.youtube.com/watch?v=6E468E-hZt8&list=PLN29t0aXLwSpBQPvqkfsma9MJa-nhDa9G) <br>
 [Como utilizar a FONTE DE BANCADA do JEITO CERTO?](https://www.youtube.com/watch?v=7PMRHtS1y-8) <br>
