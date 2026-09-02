@@ -5,6 +5,7 @@ Associado a [SGI-CFTV/Gestão de energia](https://github.com/Wanderson304/SGI-CF
 [Por que a fonte é "CHAVEADA"? O que quer dizer? Qual o significado desse nome?](https://www.youtube.com/watch?v=Gn6T4ch2oWo) <br>
 [DIFERENÇA ENTRE FONTE CHAVEADA E FONTE LINEAR, PASSO A PASSO, O QUE É UMA FONTE CHAVEADA?](https://www.youtube.com/watch?v=kK0DJNtjfc8) <br>
 [DIFERENÇA CRUCIAL ENTRE FONTE CHAVEADA E FONTE LINEAR](https://www.youtube.com/watch?v=diPdK9KXpvk) <br>
+[Curso de Fonte Chaveada - Como Entender do Zero Eletronica Facil](https://www.youtube.com/watch?v=ltO3AEq2h94) <br>
 
 [LINEAR ou CHAVEADA? O SEGREDO Para Escolher a Melhor Fonte:](https://www.youtube.com/watch?v=HBoNIMRn9As) <br>
 [TRETA | Fonte automotiva X Fonte CHINA](https://www.youtube.com/watch?v=yfhPKTQ53gM) <br>
