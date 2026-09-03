@@ -32,6 +32,7 @@ Siga para [Formação Fonte de Bancada](https://github.com/Wanderson304/GSTI-Har
 Associado a [DVR-e-NVR/hardware](https://github.com/Wanderson304/SGI-CFTV/wiki/DVR-e-NVR-%E2%80%90-Hardware) <br>
 
 [Como consertar Placas Eletrônicas](https://www.youtube.com/playlist?list=PLR4sXzwJ-tCbQZu1AB1FwDUthaQsu3G3F) <br>
+[Nã tenha medo! Passo a passo para analisar componentes SMD na placa eletrônica](https://www.youtube.com/watch?v=RVU4fAojfaI) <br>
 [Aula 01 - Aprenda a Consertar Qualquer Placa Eletrônica](https://www.youtube.com/watch?v=2OECF0dX5ig&t=2446s) <br>
 [Aula 02 - Como Entender o Funcionamento das Placas?](https://www.youtube.com/watch?v=WzvJtpXU0ak&t=2120s) <br>
 [Curso de Manutenção, Conserto e Reparo de Placas Eletrônicas](https://www.udemy.com/course/curso-de-manutencao-e-reparo-de-placas-eletronicas-geral/?srsltid=AfmBOopUlfgYz3jg_rBCnsMrUSkuMm67yfE0QEnyz_hvBuLC5hbjQTBT) <br>
