@@ -51,3 +51,7 @@ Associado a [DVR-e-NVR/hardware](https://github.com/Wanderson304/SGI-CFTV/wiki/D
 [Como testar componentes eletrônicos!!](https://www.youtube.com/watch?v=qgzzU2021XU) <br>
 [Medir tensão ou queda de tensão? Qual a melhor técnica para chegar ao diagnóstico?](https://www.youtube.com/watch?v=QZloz2cnoSE) - [[BASE]] <br>
 [Análise de circuitos através da queda de tensão nos resistores - parte 01](https://www.youtube.com/watch?v=hkKMosgzciE) - [[BASE]] <br>
+
+**Anotações**
+
+<img width="457" height="592" alt="image" src="https://github.com/user-attachments/assets/af500482-b2c1-4239-810c-b29f6b72d3ac" /> <br>
