@@ -2,6 +2,7 @@
 
 Associado a [Engenharia-Eletricidade/Multimetro](https://github.com/Wanderson304/Engenharia-Eletricidade/wiki/09.3-%E2%80%90-Mult%C3%ADmetro) <br>
 
+[Significado dos simbolos do Multimetro](https://youtube.com/shorts/zb__bdDI8YQ?si=nEmwzRUA9DZ5kbXx) - [[BASE]] <br>
 [Como usar o Multimetro](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/f4a71f62-22fd-4b81-a2dc-3f4c39f287c5/4d099f3b-8020-4aa0-af9e-07e3ae85d010?club=3e468f81-1845-4331-b989-cc02170c4094) - [[BASE]] <br>
 [MEDIDAS DE TENSÃO COM MULTÍMETRO ANALÓGICO](https://www.youtube.com/watch?v=uRk994BO5XU&list=PLsq1_XLYWVXlY5dC6pTErodHCY2r2EbRL&index=8) - [[BASE]] <br>
 [Aprenda como usar o Multímetro Digital na Prática](https://www.youtube.com/watch?v=u4W93w8FxJQ) - OK<br>
