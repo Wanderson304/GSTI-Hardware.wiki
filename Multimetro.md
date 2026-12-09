@@ -7,6 +7,7 @@ Associado a [Engenharia-Eletricidade/Multimetro](https://github.com/Wanderson304
 [MEDIDAS DE TENSÃO COM MULTÍMETRO ANALÓGICO](https://www.youtube.com/watch?v=uRk994BO5XU&list=PLsq1_XLYWVXlY5dC6pTErodHCY2r2EbRL&index=8) - [[BASE]] <br>
 [Aprenda como usar o Multímetro Digital na Prática](https://www.youtube.com/watch?v=u4W93w8FxJQ) - OK<br>
 [Como usar todos recursos do Multimetro | O guia Completo | INETEC](https://www.youtube.com/watch?v=DYSedGRv8IA) - [[TOP]]  <br>
+[Mapas Visuais teste com Multimetro](https://mapaatlas.lovable.app/?fbclid=IwdGRjcAWE2rBleHRuA2FlbQEwAHBkb2YFYWRpZAAAL8tI2TTvc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfijjqflg9-YKAjuK4wET-0r7jaUbhNcgy0HxVGsJFfb87ikHkZrSxkYhIMH4_aem_ti8ZTlI_Y72HX-FNb-AqMg&utm_medium=paid&utm_source=fb&utm_id=52550146233175&utm_content=52550146233375&utm_term=52550146233575&utm_campaign=52550146233175) - [[BASE]] <br>
 
 [Curso de Eletrônica como funciona o Multímetro](https://www.youtube.com/watch?v=ZkWeHKM-dFg&t=7s) <br>
 [APRENDA a Usar o MULTIMETRO - Passo a passo](https://www.youtube.com/watch?v=xUYan9Nzj6E) <br>
